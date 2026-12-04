@@ -1,4 +1,5 @@
-const indexPages = {
+const indexPageData = {
+
 };
 
-export default indexPages;
+export default indexPageData;

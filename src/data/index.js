@@ -27,3 +27,8 @@ function getAllPageContext() {
         ]
     };
 }
+
+const indexPages = {
+};
+
+export default indexPages;
