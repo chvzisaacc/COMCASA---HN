@@ -2,136 +2,101 @@
 <html lang="es">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Blog · Tierra Viva</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Less | Tierra Viva</title>
+    <link rel="stylesheet" href="./src/less/style.less" />
+    <script type="module" src="./src/js/main.js"></script>
 </head>
 
 <body>
-
-    <header class="site-header">
-        <div class="topbar">
-            <div class="wrap">
-                <span>Teléfono por confirmar · Atención personalizada</span>
-                <span>ventas@tierraviva.example</span>
-                <span class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">Pinterest</a></span>
-            </div>
-        </div>
-        <div class="wrap brandrow">
-            <a class="logo" href="#"><strong>tierra viva</strong><small>PIEDRA NATURAL</small></a>
-            <a class="btn-quote" href="#">Solicitar cotización</a>
-            <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false"
-                aria-controls="nav"><span></span></button>
-        </div>
-        <nav class="mainnav" id="nav" aria-label="Principal">
-            <div class="wrap">
-                <ul>
-                    <li><a href="#">Inicio</a></li>
-                    <li><a href="#">Acerca de nosotros</a></li>
-                    <li><a href="#">Catálogo</a></li>
-                    <li><a href="#">Ofertas</a></li>
-                    <li><a href="#">Cómo comprar</a></li>
-                    <li><a href="#">Galería de imágenes</a></li>
-                    <li><a href="#" aria-current="page">Blog</a></li>
-                    <li><a href="#">Preguntas frecuentes</a></li>
-                    <li><a href="#">Sucursal</a></li>
-                    <li><a href="#">Contáctenos</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <div class="wrap">
-            <div class="crumbs"><a href="#">Inicio</a><span>/</span>Blog</div>
+    <main class="page-blog">
+        <div class="tv-wrap">
+            <div class="crumbs"><a href="index.html">Inicio</a><span>/</span>Blog</div>
             <span class="eyebrow">Blog</span>
             <h1>Ideas que toman forma.</h1>
             <p class="lead">Inspiración, materiales y consejos para construir espacios que perduran.</p>
 
             <section class="featured" aria-label="Artículo destacado">
-                <img src="img/cocina-piedra.jpg" alt="Cocina con isla de mármol y patio con olivo">
+                <img src="./src/images/cocina-piedra.jpg" alt="Cocina con isla de mármol y patio con olivo">
                 <div class="txt">
                     <span class="meta">Destacado · Guía de materiales</span>
                     <h2>Mármol o granito: ¿cuál es ideal para tu proyecto?</h2>
                     <p>Conoce sus diferencias y elige con confianza.</p>
-                    <a class="btn" href="#">Leer artículo destacado →</a>
+                    <a class="tv-btn" href="#">Leer artículo destacado →</a>
                 </div>
             </section>
 
             <section class="filters" aria-label="Buscar y filtrar">
-                <label for="q">Buscar en el blog</label>
+                <label for="blog-q">Buscar en el blog</label>
                 <div class="row">
-                    <input id="q" type="search" placeholder="Buscar por material o tema">
+                    <input id="blog-q" type="search" placeholder="Buscar por material o tema">
                     <div class="chips">
-                        <button class="chip" aria-pressed="true">Todos</button>
-                        <button class="chip" aria-pressed="false">Materiales</button>
-                        <button class="chip" aria-pressed="false">Cuidados</button>
-                        <button class="chip" aria-pressed="false">Inspiración</button>
+                        <button class="chip" type="button" data-filter="all" aria-pressed="true">Todos</button>
+                        <button class="chip" type="button" data-filter="Materiales"
+                            aria-pressed="false">Materiales</button>
+                        <button class="chip" type="button" data-filter="Cuidados" aria-pressed="false">Cuidados</button>
+                        <button class="chip" type="button" data-filter="Inspiración"
+                            aria-pressed="false">Inspiración</button>
                     </div>
                 </div>
             </section>
 
-            <p class="count">6 artículos para inspirarte</p>
+            <p class="count"><span id="blog-count">6</span> artículos para inspirarte</p>
 
             <section class="grid" aria-label="Artículos">
-                <article class="card">
-                    <img src="img/marmol.jpg" alt="Lámina de mármol blanco con vetas">
+                <article class="card" data-category="Materiales">
+                    <img src="./src/images/marmol.jpg" alt="Lámina de mármol blanco con vetas">
                     <div class="body">
                         <span class="meta">Materiales · 5 min</span>
                         <h3>Mármol o granito: ¿cuál es ideal para tu proyecto?</h3>
                         <p>Conoce sus diferencias y elige con confianza.</p>
-                        <a class="btn" href="#">Leer artículo →</a>
+                        <a class="tv-btn" href="#">Leer artículo →</a>
                     </div>
                 </article>
-                <article class="card">
-                    <img src="img/bano-travertino.jpg" alt="Baño en travertino con espejo redondo">
+                <article class="card" data-category="Cuidados">
+                    <img src="./src/images/bano-travertino.jpg" alt="Baño en travertino con espejo redondo">
                     <div class="body">
                         <span class="meta">Cuidados · 4 min</span>
                         <h3>Cómo cuidar la belleza de tu piedra natural</h3>
                         <p>Hábitos sencillos para conservar sus acabados.</p>
-                        <a class="btn" href="#">Leer artículo →</a>
+                        <a class="tv-btn" href="#">Leer artículo →</a>
                     </div>
                 </article>
-                <article class="card">
-                    <img src="img/fachada.jpg" alt="Fachada de cantera con paisaje de montaña">
+                <article class="card" data-category="Inspiración">
+                    <img src="./src/images/fachada.jpg" alt="Fachada de cantera con paisaje de montaña">
                     <div class="body">
                         <span class="meta">Inspiración · 6 min</span>
                         <h3>Cantera: carácter y calidez en cada fachada</h3>
                         <p>Un material que conecta arquitectura y origen.</p>
-                        <a class="btn" href="#">Leer artículo →</a>
+                        <a class="tv-btn" href="#">Leer artículo →</a>
                     </div>
                 </article>
-                <article class="card">
-                    <img src="img/sala-travertino.jpg" alt="Sala con ventanales y piso de travertino">
+                <article class="card" data-category="Inspiración">
+                    <img src="./src/images/sala-travertino.jpg" alt="Sala con ventanales y piso de travertino">
                     <div class="body">
                         <span class="meta">Inspiración · 5 min</span>
                         <h3>Travertino: textura natural para interiores serenos</h3>
                         <p>Ideas para pisos, muros y espacios cálidos.</p>
-                        <a class="btn" href="#">Leer artículo →</a>
+                        <a class="tv-btn" href="#">Leer artículo →</a>
                     </div>
                 </article>
-                <article class="card">
-                    <img src="img/taller.jpg" alt="Artesano midiendo un bloque de piedra">
+                <article class="card" data-category="Materiales">
+                    <img src="./src/images/taller.jpg" alt="Artesano midiendo un bloque de piedra">
                     <div class="body">
                         <span class="meta">Materiales · 7 min</span>
                         <h3>Del bloque al acabado: el oficio de transformar piedra</h3>
                         <p>Conoce las etapas que dan forma a cada pieza.</p>
-                        <a class="btn" href="#">Leer artículo →</a>
+                        <a class="tv-btn" href="#">Leer artículo →</a>
                     </div>
                 </article>
-                <article class="card">
-                    <img src="img/showroom.jpg" alt="Showroom con láminas de piedra y mesa de madera">
+                <article class="card" data-category="Materiales">
+                    <img src="./src/images/showroom.jpg" alt="Showroom con láminas de piedra">
                     <div class="body">
                         <span class="meta">Materiales · 3 min</span>
                         <h3>Qué llevar a tu primera visita al showroom</h3>
                         <p>Aprovecha mejor tu sesión de asesoría.</p>
-                        <a class="btn" href="#">Leer artículo →</a>
+                        <a class="tv-btn" href="#">Leer artículo →</a>
                     </div>
                 </article>
             </section>
@@ -140,64 +105,6 @@
             </p>
         </div>
     </main>
-
-    <footer class="site-footer">
-        <div class="wrap">
-            <div class="fgrid">
-                <div>
-                    <a class="logo" href="#"><strong>tierra viva</strong><small>PIEDRA NATURAL</small></a>
-                    <p>La fuerza de la naturaleza.<br>La esencia de tus espacios.</p>
-                    <p>Transformación y comercialización de mármol, granito, cantera y travertino.</p>
-                </div>
-                <div>
-                    <h4>Explora</h4>
-                    <ul class="cols2">
-                        <li><a href="#">Inicio</a></li>
-                        <li><a href="#">Galería de imágenes</a></li>
-                        <li><a href="#">Acerca de nosotros</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Catálogo</a></li>
-                        <li><a href="#">Preguntas frecuentes</a></li>
-                        <li><a href="#">Ofertas</a></li>
-                        <li><a href="#">Sucursal</a></li>
-                        <li><a href="#">Cómo comprar</a></li>
-                        <li><a href="#">Contáctenos</a></li>
-                    </ul>
-                </div>
-                <div class="contact">
-                    <h4>Contacto</h4>
-                    <p>Teléfono por confirmar<br>ventas@tierraviva.example<br>Dirección por confirmar</p>
-                    <p>Lun–Vie 9:00–18:00<br>Sáb 9:00–14:00<br>Horarios por confirmar</p>
-                </div>
-                <div>
-                    <h4>Síguenos en contacto</h4>
-                    <ul>
-                        <li><a href="#">Instagram →</a></li>
-                        <li><a href="#">Facebook →</a></li>
-                        <li><a href="#">Pinterest →</a></li>
-                    </ul>
-                    <a class="btn-wa" href="#">Escríbenos por WhatsApp →</a>
-                </div>
-            </div>
-            <div class="legal">
-                <span>© 2026 Tierra Viva. Todos los derechos reservados.</span>
-                <span class="l"><a href="#">Aviso de privacidad</a><a href="#">Términos y condiciones</a></span>
-                <span class="demo">Propuesta conceptual. Marca, cifras y datos comerciales de demostración; validar
-                    antes de publicar.</span>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        var b = document.querySelector('.menu-btn'), n = document.getElementById('nav');
-        b.addEventListener('click', function () { var o = n.classList.toggle('open'); b.setAttribute('aria-expanded', o) });
-        document.querySelectorAll('.chip').forEach(function (c) {
-            c.addEventListener('click', function () {
-                document.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', 'false') });
-                c.setAttribute('aria-pressed', 'true');
-            })
-        });
-    </script>
 </body>
 
 </html>
