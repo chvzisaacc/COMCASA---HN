@@ -1,8 +1,12 @@
 import indexPageData from './pages/indexPages.js';
+import galeriaPageData from './pages/galeriaPages.js';
 
 export const getData = (page) => {
     let contextData = {};
     switch (page) {
+        case "/galeria.html":
+            contextData = { ...contextData, ...galeriaPageData };
+            break;
         case "/index.html":
         default:
             contextData = { ...contextData, ...indexPageData };

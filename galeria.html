@@ -11,7 +11,32 @@
 
 <body>
     {{>Navbar}}
-    {{>Galeria}}
+    <main class="page-galeria">
+        <section data-role="galeria-intro" class="galeria-intro">
+            <div class="container">
+                <h1>{{galeria_titulo}}</h1>
+                <p>{{galeria_descripcion}}</p>
+            </div>
+        </section>
+
+        {{#each galeriaSecciones}}
+        <section data-role="galeria-seccion" class="container galeria-seccion">
+            <h2>{{seccion_titulo}}</h2>
+            {{#if seccion_descripcion}}
+            <p>{{seccion_descripcion}}</p>
+            {{/if}}
+            <div class="grid">
+                <div class="row">
+                    {{#each imagenes}}
+                    <div class="col-12 col-m-6 col-l-3">
+                        {{>galeria/GaleriaItem}}
+                    </div>
+                    {{/each}}
+                </div>
+            </div>
+        </section>
+        {{/each}}
+    </main>
     {{>Footer}}
 </body>
 
