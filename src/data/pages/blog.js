@@ -1,23 +1,23 @@
 const blogData = {
     blog: {
         title: "Ideas que toman forma.",
-        lead: "Inspiración, materiales y consejos para construir espacios que perduran.",
+        lead: "Inspiración, materiales y consejos para construir espacios con piedra natural hondureña.",
         featured: {
-            meta: "Destacado · Guía de materiales",
-            title: "Mármol o granito: ¿cuál es ideal para tu proyecto?",
-            text: "Conoce sus diferencias y elige con confianza.",
-            image: "./src/images/cocina-piedra.jpg",
-            alt: "Cocina con isla de mármol y patio con olivo",
+            meta: "Destacado · Producto estrella",
+            title: "Enchape rústico relieve: el favorito de nuestros clientes",
+            text: "Cantera con relieve natural y cortes a medida para darle a tu proyecto una imagen única.",
+            image: "./src/images/destacado-patio.jpg",
+            alt: "Patio con pared de enchape de piedra natural junto a una piscina",
             href: "#"
         },
-        categories: ["Materiales", "Cuidados", "Inspiración"],
+        categories: ["Enchapes", "Construcción", "Artesanales"],
         posts: [
-            { category: "Materiales", minutes: 5, title: "Mármol o granito: ¿cuál es ideal para tu proyecto?", text: "Conoce sus diferencias y elige con confianza.", image: "./src/images/marmol.jpg", alt: "Lámina de mármol blanco con vetas", href: "#" },
-            { category: "Cuidados", minutes: 4, title: "Cómo cuidar la belleza de tu piedra natural", text: "Hábitos sencillos para conservar sus acabados.", image: "./src/images/bano-travertino.jpg", alt: "Baño en travertino con espejo redondo", href: "#" },
-            { category: "Inspiración", minutes: 6, title: "Cantera: carácter y calidez en cada fachada", text: "Un material que conecta arquitectura y origen.", image: "./src/images/fachada.jpg", alt: "Fachada de cantera con paisaje de montaña", href: "#" },
-            { category: "Inspiración", minutes: 5, title: "Travertino: textura natural para interiores serenos", text: "Ideas para pisos, muros y espacios cálidos.", image: "./src/images/sala-travertino.jpg", alt: "Sala con ventanales y piso de travertino", href: "#" },
-            { category: "Materiales", minutes: 7, title: "Del bloque al acabado: el oficio de transformar piedra", text: "Conoce las etapas que dan forma a cada pieza.", image: "./src/images/taller.jpg", alt: "Artesano midiendo un bloque de piedra", href: "#" },
-            { category: "Materiales", minutes: 3, title: "Qué llevar a tu primera visita al showroom", text: "Aprovecha mejor tu sesión de asesoría.", image: "./src/images/showroom.jpg", alt: "Showroom con láminas de piedra", href: "#" }
+            { category: "Enchapes", minutes: 4, title: "Rústico relieve o rústico plano: ¿cuál elegir?", text: "Relieve en cortes de 10x30, 15x30 y 20x40 cm, o plano de 1 cm de grosor.", image: "./src/images/enchape-rustico.jpg", alt: "Pared de enchape rústico de cantera en tonos cálidos", href: "#" },
+            { category: "Enchapes", minutes: 4, title: "Slate: cortes a medida para paredes con carácter", text: "Slate de 10x10 cm y Slate 3M en tres medidas, empacados en cajas de 1 m².", image: "./src/images/slate-pared.jpg", alt: "Muros de enchape tipo slate en tonos oscuros", href: "#" },
+            { category: "Enchapes", minutes: 5, title: "Laja: relieve original para paredes y pisos", text: "Formato irregular en grosor de ½” o 1” según el uso que necesites.", image: "./src/images/laja-irregular.jpg", alt: "Piedra laja de formato irregular apilada", href: "#" },
+            { category: "Construcción", minutes: 3, title: "Bloques de piedra natural para construir con plusvalía", text: "Bloques sólidos para paredes, muros perimetrales, islas de cocina y columnas.", image: "./src/images/bloques-estructurales.jpg", alt: "Construcción con bloques estructurales de piedra natural", href: "#" },
+            { category: "Construcción", minutes: 3, title: "Mosaicos, paneles y listelos pegados en malla", text: "Piezas elaboradas por manos hondureñas, listas para pegar en interiores y exteriores.", image: "./src/images/mosaico-espiga.jpg", alt: "Mosaico de piedra natural en patrón espiga", href: "#" },
+            { category: "Artesanales", minutes: 3, title: "Lavabos artesanales de piedra para tu baño", text: "Variedad de estilos y colores naturales de nuestras canteras, listos para su uso.", image: "./src/images/lavabos.jpg", alt: "Lavabos artesanales de piedra natural", href: "#" }
         ]
     }
 };
