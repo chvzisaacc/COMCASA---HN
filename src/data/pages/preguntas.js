@@ -31,9 +31,7 @@ const preguntasData = {
         ],
         cta: {
             title: "Hablemos de tu proyecto.",
-            text: "Nuestro equipo puede orientarte para elegir tu material y preparar una cotización.",
-            button: "Hablar con un asesor →",
-            href: "contactenos.html"
+            text: "Nuestro equipo puede orientarte para elegir tu material y preparar una cotización."
         }
     }
 };
