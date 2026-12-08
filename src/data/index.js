@@ -1,22 +1,9 @@
 import indexPageData from './pages/indexPages.js';
 import galeriaPageData from './pages/galeriaPages.js';
 
-export const getData = (page) => {
-    let contextData = {};
-    switch (page) {
-        case "/galeria.html":
-            contextData = { ...contextData, ...galeriaPageData };
-            break;
-        case "/index.html":
-        default:
-            contextData = { ...contextData, ...indexPageData };
-            break;
-    }
-    return { ...contextData, ...getAllPageContext() };
-};
-
 function getAllPageContext() {
     return {
+        siteName: "COMCASA HN",
         navLinks: [
             { href: "index.html", label: "Inicio" },
             { href: "acerca-de-nosotros.html", label: "Acerca de nosotros" },
@@ -32,7 +19,10 @@ function getAllPageContext() {
     };
 }
 
-const indexPages = {
-};
-
-export default indexPages;
+export default function getPageContext() {
+    return {
+        ...getAllPageContext(),
+        ...indexPageData,
+        ...galeriaPageData
+    };
+}

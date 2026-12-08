@@ -10,53 +10,9 @@
 </head>
 
 <body>
-    {{>Navbar}}
-    <main class="page-galeria">
-        <section data-role="galeria-intro" class="galeria-intro">
-            <div class="container">
-                <h1>{{galeria_titulo}}</h1>
-                <p>{{galeria_descripcion}}</p>
-            </div>
-        </section>
-
-        <section data-role="galeria-seccion" class="container galeria-seccion">
-            <h2>{{carrusel_titulo}}</h2>
-            <p>{{carrusel_descripcion}}</p>
-            <div data-role="galeria-carrusel" class="carrusel">
-                <div class="carrusel-pista">
-                    {{#each galeriaCarrusel}}
-                    {{>galeria/CarruselSlide}}
-                    {{/each}}
-                </div>
-                <button type="button" class="carrusel-boton anterior" aria-label="Foto anterior">&#8249;</button>
-                <button type="button" class="carrusel-boton siguiente" aria-label="Foto siguiente">&#8250;</button>
-                <div class="carrusel-puntos">
-                    {{#each galeriaCarrusel}}
-                    <button type="button" class="carrusel-punto {{#if @first}}activo{{/if}}" aria-label="Ver {{titulo}}"></button>
-                    {{/each}}
-                </div>
-            </div>
-        </section>
-
-        {{#each galeriaSecciones}}
-        <section data-role="galeria-seccion" class="container galeria-seccion">
-            <h2>{{seccion_titulo}}</h2>
-            {{#if seccion_descripcion}}
-            <p>{{seccion_descripcion}}</p>
-            {{/if}}
-            <div class="grid">
-                <div class="row">
-                    {{#each imagenes}}
-                    <div class="{{columnas}}">
-                        {{>galeria/GaleriaItem}}
-                    </div>
-                    {{/each}}
-                </div>
-            </div>
-        </section>
-        {{/each}}
-    </main>
-    {{>Footer}}
+    {{> HeaderFooter/header}}
+    {{>Galeria}}
+    {{> HeaderFooter/footer}}
 </body>
 
 </html>
