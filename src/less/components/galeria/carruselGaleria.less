@@ -1,0 +1,106 @@
+.page-galeria {
+    .carrusel {
+        position: relative;
+        margin-top: @galeria_units[4];
+        border-radius: 6px;
+        overflow: hidden;
+        background-color: @alternate-bg-color;
+        .galeria-sombra-md();
+
+        .carrusel-pista {
+            position: relative;
+            height: @galeria_alturas[carrusel-movil];
+            @media (min-width: @galeria_breakpoints[desktop]) {
+                height: @galeria_alturas[carrusel];
+            }
+        }
+
+        [data-role="carrusel-slide"] {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            margin: @galeria_units[0];
+            opacity: 0;
+            transition: opacity 0.6s;
+            &.activo {
+                opacity: 1;
+            }
+            img {
+                display: block;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            figcaption {
+                position: absolute;
+                left: @galeria_units[4];
+                bottom: @galeria_units[8];
+                padding: @galeria_units[3] @galeria_units[4];
+                background-color: fade(@alternate-bg-color, 80%);
+                border-left: 4px solid @secondary-bg-color;
+                color: @alternate-tx-color;
+                h3 {
+                    margin: @galeria_units[0];
+                    font-size: 1.25rem;
+                    @media (min-width: @galeria_breakpoints[desktop]) {
+                        font-size: 1.75rem;
+                    }
+                }
+                p {
+                    margin: @galeria_units[1] @galeria_units[0] @galeria_units[0];
+                    color: lighten(@secondary-bg-color, 20%);
+                }
+            }
+        }
+
+        .carrusel-boton {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 44px;
+            height: 44px;
+            border: none;
+            border-radius: 50%;
+            background-color: fade(@alternate-bg-color, 70%);
+            color: @secondary-tx-color;
+            font-size: 2rem;
+            line-height: 1;
+            cursor: pointer;
+            &.anterior {
+                left: @galeria_units[3];
+            }
+            &.siguiente {
+                right: @galeria_units[3];
+            }
+            &:hover {
+                background-color: @secondary-bg-color;
+            }
+        }
+
+        .carrusel-puntos {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: @galeria_units[3];
+            display: flex;
+            justify-content: center;
+            column-gap: @galeria_units[2];
+        }
+
+        .carrusel-punto {
+            width: 12px;
+            height: 12px;
+            padding: @galeria_units[0];
+            border: 2px solid @secondary-tx-color;
+            border-radius: 50%;
+            background-color: transparent;
+            cursor: pointer;
+            &.activo {
+                background-color: @secondary-bg-color;
+                border-color: @secondary-bg-color;
+            }
+        }
+    }
+}

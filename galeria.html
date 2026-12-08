@@ -19,6 +19,25 @@
             </div>
         </section>
 
+        <section data-role="galeria-seccion" class="container galeria-seccion">
+            <h2>{{carrusel_titulo}}</h2>
+            <p>{{carrusel_descripcion}}</p>
+            <div data-role="galeria-carrusel" class="carrusel">
+                <div class="carrusel-pista">
+                    {{#each galeriaCarrusel}}
+                    {{>galeria/CarruselSlide}}
+                    {{/each}}
+                </div>
+                <button type="button" class="carrusel-boton anterior" aria-label="Foto anterior">&#8249;</button>
+                <button type="button" class="carrusel-boton siguiente" aria-label="Foto siguiente">&#8250;</button>
+                <div class="carrusel-puntos">
+                    {{#each galeriaCarrusel}}
+                    <button type="button" class="carrusel-punto {{#if @first}}activo{{/if}}" aria-label="Ver {{titulo}}"></button>
+                    {{/each}}
+                </div>
+            </div>
+        </section>
+
         {{#each galeriaSecciones}}
         <section data-role="galeria-seccion" class="container galeria-seccion">
             <h2>{{seccion_titulo}}</h2>
@@ -28,7 +47,7 @@
             <div class="grid">
                 <div class="row">
                     {{#each imagenes}}
-                    <div class="col-12 col-m-6 col-l-3">
+                    <div class="{{columnas}}">
                         {{>galeria/GaleriaItem}}
                     </div>
                     {{/each}}
