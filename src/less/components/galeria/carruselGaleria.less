@@ -1,3 +1,5 @@
+// Carrusel: en celular la foto va arriba y el texto abajo;
+// en escritorio la foto ocupa la mitad izquierda y el texto la derecha.
 .page-galeria {
     .carrusel {
         position: relative;
@@ -22,42 +24,64 @@
             width: 100%;
             height: 100%;
             margin: @galeria_units[0];
+            display: flex;
+            flex-direction: column;
             opacity: 0;
             transition: opacity 0.6s;
+            @media (min-width: @galeria_breakpoints[desktop]) {
+                flex-direction: row;
+            }
             &.activo {
                 opacity: 1;
             }
             img {
                 display: block;
                 width: 100%;
-                height: 100%;
+                height: @galeria_alturas[carrusel-foto-movil];
                 object-fit: cover;
+                @media (min-width: @galeria_breakpoints[desktop]) {
+                    width: 50%;
+                    height: 100%;
+                }
             }
             figcaption {
-                position: absolute;
-                left: @galeria_units[4];
-                bottom: @galeria_units[8];
-                padding: @galeria_units[3] @galeria_units[4];
-                background-color: fade(@alternate-bg-color, 80%);
-                border-left: 4px solid @secondary-bg-color;
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding: @galeria_units[4] @galeria_units[6] @galeria_units[8];
+                border-top: 4px solid @secondary-bg-color;
                 color: @alternate-tx-color;
+                @media (min-width: @galeria_breakpoints[desktop]) {
+                    padding: @galeria_units[8] (@galeria_units[8] * 2);
+                    border-top: none;
+                    border-left: 4px solid @secondary-bg-color;
+                }
+                .carrusel-etiqueta {
+                    font-size: 0.8rem;
+                    font-weight: bold;
+                    text-transform: uppercase;
+                    letter-spacing: 1px;
+                    color: lighten(@secondary-bg-color, 15%);
+                }
                 h3 {
-                    margin: @galeria_units[0];
-                    font-size: 1.25rem;
+                    margin: @galeria_units[2] @galeria_units[0];
+                    font-size: 1.4rem;
                     @media (min-width: @galeria_breakpoints[desktop]) {
-                        font-size: 1.75rem;
+                        font-size: 2rem;
                     }
                 }
                 p {
-                    margin: @galeria_units[1] @galeria_units[0] @galeria_units[0];
-                    color: lighten(@secondary-bg-color, 20%);
+                    margin: @galeria_units[0];
+                    line-height: 1.5;
+                    color: darken(@alternate-tx-color, 10%);
                 }
             }
         }
 
         .carrusel-boton {
             position: absolute;
-            top: 50%;
+            top: (@galeria_alturas[carrusel-foto-movil] / 2);
             transform: translateY(-50%);
             width: 44px;
             height: 44px;
@@ -68,6 +92,9 @@
             font-size: 2rem;
             line-height: 1;
             cursor: pointer;
+            @media (min-width: @galeria_breakpoints[desktop]) {
+                top: 50%;
+            }
             &.anterior {
                 left: @galeria_units[3];
             }
@@ -87,13 +114,16 @@
             display: flex;
             justify-content: center;
             column-gap: @galeria_units[2];
+            @media (min-width: @galeria_breakpoints[desktop]) {
+                left: 50%;
+            }
         }
 
         .carrusel-punto {
             width: 12px;
             height: 12px;
             padding: @galeria_units[0];
-            border: 2px solid @secondary-tx-color;
+            border: 2px solid @alternate-tx-color;
             border-radius: 50%;
             background-color: transparent;
             cursor: pointer;
