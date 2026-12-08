@@ -1,23 +1,4 @@
 import indexPageData from './pages/indexPages.js';
-import blogData from './pages/blog.js';
-import preguntasData from './pages/preguntas.js';
-
-export const getData = (page) => {
-    let contextData = {};
-    switch (page) {
-        case "/index.html":
-        case "/blog.html":
-            contextData = { ...contextData, ...blogData };
-            break;
-        case "/preguntas.html":
-            contextData = { ...contextData, ...preguntasData };
-            break;
-        default:
-            contextData = { ...contextData, ...indexPageData };
-            break;
-    }
-    return { ...contextData, ...getAllPageContext() };
-};
 
 function getAllPageContext() {
     return {
@@ -37,4 +18,9 @@ function getAllPageContext() {
     };
 }
 
-export default getData;
+export default function getPageContext() {
+    return {
+        ...getAllPageContext(),
+        ...indexPageData
+    };
+}
