@@ -1,5 +1,4 @@
 // Columnas (mismo sistema que grid.less del ejemplo)
-const ancho_12 = "col-12 col-m-12 col-l-12";
 const ancho_8 = "col-12 col-m-6 col-l-8";
 const ancho_6 = "col-12 col-m-6 col-l-6";
 const ancho_4 = "col-12 col-m-6 col-l-4";
@@ -189,7 +188,7 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-pisos-1.jpg",
                     "img_alt": "Losas cuadradas de piedra natural apiladas",
                     "titulo": "Losas para piso",
-                    "descripcion": "",
+                    "descripcion": "Patios y corredores",
                     "columnas": ancho_6,
                     "tamano": "grande",
                 },
@@ -197,7 +196,7 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-pisos-2.jpg",
                     "img_alt": "Mosaico de piedra natural en patrón de espiga",
                     "titulo": "Mosaico en espiga",
-                    "descripcion": "",
+                    "descripcion": "Diseño clásico",
                     "columnas": ancho_3,
                     "tamano": "grande",
                 },
@@ -208,14 +207,6 @@ const galeriaPageData = {
                     "descripcion": "Hecho en nuestro taller",
                     "columnas": ancho_3,
                     "tamano": "grande",
-                },
-                {
-                    "img": "./src/images/galeria-pisos-4.jpg",
-                    "img_alt": "Patio con piso de piedra natural en varios tonos y sillas",
-                    "titulo": "Piso de patio",
-                    "descripcion": "Tonos combinados",
-                    "columnas": ancho_12,
-                    "tamano": "",
                 }
             ]
         },
@@ -235,7 +226,7 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-productos-1.jpg",
                     "img_alt": "Lavamanos tallados en piedra natural",
                     "titulo": "Lavamanos de piedra",
-                    "descripcion": "",
+                    "descripcion": "Piezas únicas",
                     "columnas": ancho_4,
                     "tamano": "grande",
                 },
@@ -243,7 +234,7 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-productos-2.jpg",
                     "img_alt": "Piezas de enchape de piedra natural sobre una tarima",
                     "titulo": "Piezas de enchape",
-                    "descripcion": "",
+                    "descripcion": "Listas para instalar",
                     "columnas": ancho_6,
                     "tamano": "",
                 },
@@ -265,7 +256,7 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-taller-1.jpg",
                     "img_alt": "Pared de roca natural en la cantera",
                     "titulo": "La cantera",
-                    "descripcion": "",
+                    "descripcion": "Piedra propia",
                     "columnas": ancho_4,
                     "tamano": "grande",
                 },
@@ -273,7 +264,7 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-taller-2.jpg",
                     "img_alt": "Losas gruesas de piedra natural apiladas en el taller",
                     "titulo": "Losas en el taller",
-                    "descripcion": "",
+                    "descripcion": "Gruesas y resistentes",
                     "columnas": ancho_8,
                     "tamano": "grande",
                 },
@@ -281,15 +272,15 @@ const galeriaPageData = {
                     "img": "./src/images/galeria-taller-3.jpg",
                     "img_alt": "Piedra en bruto recién extraída en el taller",
                     "titulo": "Piedra en bruto",
-                    "descripcion": "",
+                    "descripcion": "Recién extraída",
                     "columnas": ancho_6,
                     "tamano": "",
                 },
                 {
                     "img": "./src/images/galeria-taller-4.jpg",
-                    "img_alt": "Bloque de piedra recién cortado junto a la máquina de corte",
-                    "titulo": "Corte de bloques",
-                    "descripcion": "",
+                    "img_alt": "Piezas de piedra natural cortadas y paradas en filas en tonos rosa, beige y gris",
+                    "titulo": "Piezas cortadas a medida",
+                    "descripcion": "Listas para entrega",
                     "columnas": ancho_6,
                     "tamano": "",
                 }
