@@ -21,6 +21,7 @@ export const getData = (page) => {
 
 function getAllPageContext() {
     return {
+        siteName: "COMCASA HN",
         navLinks: [
             { href: "index.html", label: "Inicio" },
             { href: "acerca-de-nosotros.html", label: "Acerca de nosotros" },
