@@ -1,0 +1,207 @@
+.hero-index {
+    position: relative;
+    width: 100%;
+    min-height: 85vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: @alternate-bg-color;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg,
+                fade(@alternate-bg-color, 90%) 0%,
+                fade(@alternate-bg-color, 65%) 45%,
+                fade(@alternate-bg-color, 15%) 100%);
+        z-index: 1;
+    }
+
+    .hero-container {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        padding: 4.5rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .hero-content {
+        max-width: 540px;
+
+        .hero-eyebrow {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: @alternate-tx-color;
+            opacity: 0.85;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 3.5rem;
+            font-weight: normal;
+            line-height: 1.08;
+            color: @secondary-tx-color;
+            margin: 0 0 1.5rem 0;
+        }
+
+        .hero-subtitle {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: @alternate-tx-color;
+            margin: 0 0 2rem 0;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            margin-bottom: 1.75rem;
+
+            .hero-btn-primary {
+                padding: 0.9rem 2rem;
+                font-size: 0.85rem;
+                color: @primary-tx-color;
+                border-radius: 2px;
+                transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+                &:hover {
+                    background-color: darken(@secondary-bg-color, 7%);
+                    border-color: darken(@secondary-bg-color, 7%);
+                    color: @secondary-tx-color;
+                }
+            }
+
+            .hero-btn-secondary {
+                background-color: fade(@alternate-bg-color, 45%);
+                border: 1px solid fade(@secondary-tx-color, 65%);
+                color: @secondary-tx-color;
+                padding: 0.9rem 2rem;
+                font-size: 0.85rem;
+                border-radius: 2px;
+                transition: background-color 0.2s ease, border-color 0.2s ease;
+
+                &:hover {
+                    background-color: fade(@secondary-tx-color, 15%);
+                    border-color: @secondary-tx-color;
+                }
+            }
+        }
+
+        .hero-footnote {
+            font-size: 0.72rem;
+            color: @alternate-tx-color;
+            opacity: 0.7;
+            margin: 0;
+        }
+    }
+
+    .hero-badge {
+        background-color: fade(@alternate-bg-color, 92%);
+        padding: 1rem 1.35rem;
+        max-width: 280px;
+        border-left: 2px solid @secondary-bg-color;
+
+        .badge-eyebrow {
+            display: block;
+            font-size: 0.58rem;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: @alternate-tx-color;
+            margin-bottom: 0.35rem;
+            opacity: 0.75;
+        }
+
+        .badge-text {
+            font-size: 0.82rem;
+            line-height: 1.4;
+            color: @secondary-tx-color;
+            margin: 0;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[laptop]) {
+        min-height: 520px;
+
+        .hero-content {
+            .hero-title {
+                font-size: 3rem;
+            }
+        }
+    }
+
+    @media(max-width: @media_breakpoints[tablet]) {
+        min-height: auto;
+        background-position: center center;
+
+        .hero-overlay {
+            background: linear-gradient(180deg,
+                    fade(@alternate-bg-color, 88%) 0%,
+                    fade(@alternate-bg-color, 78%) 100%);
+        }
+
+        .hero-container {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2.5rem;
+            padding-top: 3.5rem;
+            padding-bottom: 3.5rem;
+        }
+
+        .hero-content {
+            max-width: 100%;
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        .hero-badge {
+            max-width: 100%;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[movil]) {
+        .hero-container {
+            padding-top: 2.75rem;
+            padding-bottom: 2.75rem;
+        }
+
+        .hero-content {
+            .hero-eyebrow {
+                font-size: 0.62rem;
+                letter-spacing: 1.5px;
+            }
+
+            .hero-title {
+                font-size: 2.1rem;
+            }
+
+            .hero-subtitle {
+                font-size: 0.88rem;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.75rem;
+
+                .hero-btn-primary,
+                .hero-btn-secondary {
+                    width: 100%;
+                    padding: 0.85rem 1.25rem;
+                }
+            }
+        }
+    }
+}

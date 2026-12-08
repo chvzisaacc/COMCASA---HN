@@ -54,7 +54,7 @@ const indexPageData = {
       phone: "+504 3149-9649",
       phoneHref: "tel:+50431499649",
       email: "hncomcasa@gmail.com",
-      address: "Dirección por confirmar",
+      address: "Anillo Periférico Sur, 600 mts adelante del nuevo local de Larach & Cia, adelante de Yonker Gutiérrez.",
       hoursWeek: "Lun–Vie 9:00–18:00",
       hoursSat: "Sáb 9:00–14:00",
       hoursNote: "Horarios por confirmar"
@@ -73,6 +73,26 @@ const indexPageData = {
     },
     bottom: {
       copyright: "© 2026 Comcasa HN. Todos los derechos reservados."
+    }
+  },
+  heroIndex: {
+    backgroundImage: "/images/hero.jpg",
+    eyebrow: "MATERIA PRIMA. POSIBILIDADES INFINITAS.",
+    title: "La esencia natural de tu próximo proyecto.",
+    subtitleLine1: "Mármol, granito, cantera y travertino.",
+    subtitleLine2: "Transformamos la piedra en espacios que perduran.",
+    primaryCta: {
+      label: "Ver catálogo",
+      url: "/catalogo"
+    },
+    secondaryCta: {
+      label: "Cotizar mi proyecto",
+      url: "/cotizacion"
+    },
+    footnote: "Para tu hogar. Para grandes obras.",
+    badge: {
+      eyebrow: "LA PIEDRA, EN SU MEJOR EXPRESIÓN.",
+      text: "Espacios que se sienten naturales."
     }
   }
 };

@@ -1,0 +1,34 @@
+<section class="hero-index" style="background-image: url('{{heroIndex.backgroundImage}}');">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-container">
+    <div class="hero-content">
+      <span class="hero-eyebrow">{{heroIndex.eyebrow}}</span>
+      
+      <h1 class="hero-title">{{heroIndex.title}}</h1>
+      
+      <p class="hero-subtitle">
+        {{heroIndex.subtitleLine1}}<br>
+        {{heroIndex.subtitleLine2}}
+      </p>
+
+      <div class="hero-actions">
+        <a href="{{heroIndex.primaryCta.url}}" class="button hero-btn-primary">
+          {{heroIndex.primaryCta.label}} &rarr;
+        </a>
+        <a href="{{heroIndex.secondaryCta.url}}" class="button hero-btn-secondary">
+          {{heroIndex.secondaryCta.label}}
+        </a>
+      </div>
+
+      <p class="hero-footnote">{{heroIndex.footnote}}</p>
+    </div>
+
+    {{#if heroIndex.badge}}
+      <div class="hero-badge">
+        <span class="badge-eyebrow">{{heroIndex.badge.eyebrow}}</span>
+        <p class="badge-text">{{heroIndex.badge.text}}</p>
+      </div>
+    {{/if}}
+  </div>
+</section>
