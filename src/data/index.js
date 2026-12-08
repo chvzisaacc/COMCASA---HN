@@ -20,6 +20,20 @@ function getAllPageContext() {
     };
 }
 
+function getSharedLayout(page) {
+    const actual = (page || "/index.html").replace("/", "");
+    return {
+        header: {
+            ...indexPageData.header,
+            navigation: indexPageData.header.navigation.map((item) => ({
+                ...item,
+                active: item.url === actual
+            }))
+        },
+        footer: indexPageData.footer
+    };
+}
+
 export default function getPageContext(page) {
     let pageData;
     switch (page) {
@@ -36,6 +50,7 @@ export default function getPageContext(page) {
     }
     return {
         ...getAllPageContext(),
-        ...pageData
+        ...pageData,
+        ...getSharedLayout(page)
     };
 }
