@@ -1,0 +1,50 @@
+.pagina-ofertas {
+  .hero {
+    background: @ofe-cafe;
+    color: @secondary-tx-color;
+    padding: 1.5rem 0 2.5rem;
+
+    .migas {
+      font-size: 0.72rem;
+      color: @ofe-cafe-claro;
+
+      ol { display: flex; gap: 0.4rem; }
+      li + li::before { content: '/'; margin-right: 0.4rem; }
+      a:hover { text-decoration: underline; }
+    }
+
+    .grid-hero {
+      display: grid;
+      gap: 1.75rem;
+      align-items: center;
+      margin-top: 2rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: @ofe-cafe-claro;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-family: @ofe-fuente-titulos;
+      font-weight: 500;
+      font-size: 2.4rem;
+      line-height: 1.1;
+      color: @secondary-tx-color;
+    }
+
+    .texto { margin: 0; max-width: 26rem; font-size: 0.85rem; line-height: 1.6; color: @ofe-cafe-texto; }
+    img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+    @media (min-width: @ofe-bp-md) {
+      padding-bottom: 3rem;
+
+      .grid-hero { grid-template-columns: 1fr 1.15fr; gap: 2.5rem; }
+      h1 { font-size: 3rem; }
+    }
+  }
+}

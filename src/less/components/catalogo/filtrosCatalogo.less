@@ -1,0 +1,36 @@
+.catalogo {
+  .filtros {
+    display: grid;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: @cat-panel;
+
+    @media (min-width: @cat-bp-md) {
+      grid-template-columns: repeat(3, 1fr);
+      padding: 1.5rem;
+    }
+  }
+
+  .filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    label { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.03em; }
+
+    select {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      font: inherit;
+      font-size: 0.8rem;
+      color: @primary-tx-color;
+      background: @cat-blanco;
+      border: 1px solid @cat-borde-campo;
+      border-radius: 2px;
+
+      &:focus-visible { outline: 2px solid @secondary-bg-color; outline-offset: 1px; }
+    }
+  }
+
+  .resultados { margin: 1.5rem 0 1rem; font-size: 0.7rem; color: @cat-marron; }
+}

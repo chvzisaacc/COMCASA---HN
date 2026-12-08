@@ -1,0 +1,79 @@
+.pagina-ofertas {
+  .ofertas { padding: 2rem 0 4rem; }
+
+  .grid {
+    display: grid;
+    gap: 1.25rem;
+
+    @media (min-width: @ofe-bp-md) { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .tarjeta {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: @ofe-blanco;
+    border: 1px solid @ofe-linea;
+
+    img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+    .cuerpo { display: flex; flex-direction: column; flex: 1; padding: 1rem 1.1rem 1.25rem; }
+
+    .seleccion {
+      margin: 0 0 0.6rem;
+      font-size: 0.58rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: @ofe-suave;
+    }
+
+    .descuento {
+      align-self: flex-start;
+      padding: 0.2rem 0.55rem;
+      background: @secondary-bg-color;
+      color: @secondary-tx-color;
+      font-size: 0.62rem;
+      font-weight: 700;
+    }
+
+    h2 {
+      margin: 0.7rem 0 0.35rem;
+      font-family: @ofe-fuente-titulos;
+      font-weight: 500;
+      font-size: 1.65rem;
+      color: @primary-tx-color;
+    }
+
+    .desc { margin: 0 0 0.9rem; font-size: 0.72rem; line-height: 1.5; color: @ofe-suave; }
+    .precios { display: flex; align-items: baseline; gap: 1.2rem; margin: 0 0 1.1rem; }
+    .anterior { font-size: 0.72rem; color: @ofe-suave; }
+
+    .actual {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: @primary-tx-color;
+
+      small { font-size: 0.7rem; font-weight: 600; }
+    }
+
+    .btn-naranja {
+      margin-top: auto;
+      display: block;
+      padding: 0.75rem 1.4rem;
+      text-align: center;
+      background: @secondary-bg-color;
+      color: @secondary-tx-color;
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: background 0.2s;
+
+      &:hover { background: darken(@secondary-bg-color, 8%); }
+    }
+
+    @media (min-width: @ofe-bp-md) {
+      img { aspect-ratio: 16 / 7; }
+    }
+  }
+
+  .nota { margin: 1.5rem 0 0; font-size: 0.65rem; color: @ofe-marron; }
+}

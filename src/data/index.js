@@ -1,4 +1,6 @@
 import indexPageData from './pages/indexPages.js';
+import catalogoPageData from './pages/catalogoPages.js';
+import ofertasPageData from './pages/ofertasPages.js';
 
 function getAllPageContext() {
     return {
@@ -18,9 +20,22 @@ function getAllPageContext() {
     };
 }
 
-export default function getPageContext() {
+export default function getPageContext(page) {
+    let pageData;
+    switch (page) {
+        case "/catalogo.html":
+            pageData = catalogoPageData;
+            break;
+        case "/ofertas.html":
+            pageData = ofertasPageData;
+            break;
+        case "/index.html":
+        default:
+            pageData = indexPageData;
+            break;
+    }
     return {
         ...getAllPageContext(),
-        ...indexPageData
+        ...pageData
     };
 }

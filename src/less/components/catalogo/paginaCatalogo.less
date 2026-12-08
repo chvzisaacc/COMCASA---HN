@@ -1,0 +1,24 @@
+@cat-suave: #7a6f65;
+@cat-marron: #7b4a2f;
+@cat-panel: #e6e2db;
+@cat-linea: #e3ddd3;
+@cat-borde-campo: #ddd6cb;
+@cat-blanco: #ffffff;
+@cat-fuente-titulos: 'Cormorant Garamond', Georgia, serif;
+@cat-fuente-texto: 'Manrope', system-ui, sans-serif;
+@cat-bp-md: 768px;
+@cat-bp-lg: 1024px;
+
+.catalogo {
+  padding: 1.5rem 0 4rem;
+  background: @primary-bg-color;
+  color: @primary-tx-color;
+  font-family: @cat-fuente-texto;
+
+  *, *::before, *::after { box-sizing: border-box; }
+  a { color: inherit; text-decoration: none; }
+  ul, ol { list-style: none; margin: 0; padding: 0; }
+  img { display: block; max-width: 100%; }
+
+  .contenedor { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+}
