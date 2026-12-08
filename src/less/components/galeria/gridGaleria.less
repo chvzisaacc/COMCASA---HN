@@ -17,6 +17,10 @@
         .row {
             display: flex;
             flex-wrap: wrap;
+            // Si una foto queda sola en la última fila (tablet), va centrada
+            justify-content: center;
+            // Compensa el padding de las columnas para alinear las fotos con el título
+            margin: @galeria_units[0] (@galeria_units[2] * -1);
             [class*="col-"] {
                 flex: 0 0;
                 display: flex;

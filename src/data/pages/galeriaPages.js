@@ -3,6 +3,8 @@ const ancho_8 = "col-12 col-m-6 col-l-8";
 const ancho_6 = "col-12 col-m-6 col-l-6";
 const ancho_4 = "col-12 col-m-6 col-l-4";
 const ancho_3 = "col-12 col-m-6 col-l-3";
+// Para la última foto de una sección impar: en tablet ocupa toda la fila
+const ancho_3_tablet_completo = "col-12 col-m-12 col-l-3";
 
 const galeriaPageData = {
     galeria_titulo: "Galería de proyectos",
@@ -205,7 +207,7 @@ const galeriaPageData = {
                     "img_alt": "Pieza de mosaico en espiga sobre una mesa de trabajo",
                     "titulo": "Pieza de mosaico",
                     "descripcion": "Hecho en nuestro taller",
-                    "columnas": ancho_3,
+                    "columnas": ancho_3_tablet_completo,
                     "tamano": "grande",
                 }
             ]
