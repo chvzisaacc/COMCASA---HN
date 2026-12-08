@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import path, { resolve } from 'node:path';
 import * as glob from "glob";
-import handlebars from "vite-plugin-handlebars";
+import Handlebars from "vite-plugin-handlebars";
 
 import getPageContext from "./src/data/index.js";
 
@@ -38,7 +38,7 @@ export default defineConfig(
             }
         },
         plugins: [
-            handlebars({
+            new Handlebars({
                 partialDirectory: "src/partials",
                 context: getPageContext,
             })
