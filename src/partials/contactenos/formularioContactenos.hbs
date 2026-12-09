@@ -1,0 +1,90 @@
+<section class="contactenos-principal">
+    <div class="container">
+        <div class="contactenos-grid">
+            <div class="contactenos-form-columna">
+                <span class="contactenos-antetitulo">{{contactenos.formulario.etiqueta}}</span>
+                <h2 class="seccion-titulo">{{contactenos.formulario.titulo}}</h2>
+                <p class="seccion-descripcion">{{contactenos.formulario.descripcion}}</p>
+
+                <form id="formContactenos" class="contactenos-form" data-whatsapp="{{contactenos.formulario.whatsappNumero}}" novalidate>
+                    <div class="form-fila-dos">
+                        <div class="form-campo">
+                            <label for="contacto-nombre">Nombre completo *</label>
+                            <input type="text" id="contacto-nombre" name="nombre" placeholder="Ej. Carlos Mendoza" required />
+                        </div>
+                        <div class="form-campo">
+                            <label for="contacto-telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="contacto-telefono" name="telefono" placeholder="Ej. +504 9999-9999" required />
+                        </div>
+                    </div>
+
+                    <div class="form-campo">
+                        <label for="contacto-correo">Correo electrónico *</label>
+                        <input type="email" id="contacto-correo" name="correo" placeholder="nombre@correo.com" required />
+                    </div>
+
+                    <div class="form-fila-dos">
+                        <div class="form-campo">
+                            <label for="contacto-motivo">Tipo de consulta</label>
+                            <select id="contacto-motivo" name="motivo">
+                                {{#each contactenos.formulario.motivos}}
+                                <option value="{{this}}">{{this}}</option>
+                                {{/each}}
+                            </select>
+                        </div>
+                        <div class="form-campo">
+                            <label for="contacto-material">Piedra de interés</label>
+                            <select id="contacto-material" name="material">
+                                {{#each contactenos.formulario.materiales}}
+                                <option value="{{this}}">{{this}}</option>
+                                {{/each}}
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-campo">
+                        <label for="contacto-mensaje">Mensaje o detalles del proyecto *</label>
+                        <textarea id="contacto-mensaje" name="mensaje" rows="5" placeholder="Cuéntanos medidas aproximadas, tipo de área (pared, piso, fachada) o cualquier duda..." required></textarea>
+                    </div>
+
+                    <p id="formEstado" class="form-estado" role="status" aria-live="polite"></p>
+
+                    <div class="form-acciones">
+                        <button type="submit" class="button form-btn-enviar">
+                            {{contactenos.formulario.botonEnviar}} &rarr;
+                        </button>
+                        <button type="button" id="btnEnviarWhatsapp" class="form-btn-whatsapp">
+                            {{contactenos.formulario.botonWhatsapp}} &rarr;
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <aside class="contactenos-canales-columna">
+                <span class="contactenos-antetitulo">{{contactenos.canales.etiqueta}}</span>
+                <h2 class="seccion-titulo">{{contactenos.canales.titulo}}</h2>
+
+                <div class="canales-lista">
+                    {{#each contactenos.canales.lista}}
+                    <article class="canal-card">
+                        <span class="canal-numero">{{this.numero}}</span>
+                        <h3 class="canal-titulo">{{this.titulo}}</h3>
+                        <p class="canal-valor">{{this.valor}}</p>
+                        <p class="canal-descripcion">{{this.descripcion}}</p>
+                        <a href="{{this.enlaceUrl}}" {{#if this.externo}}target="_blank" rel="noopener"{{/if}} class="canal-enlace">
+                            {{this.enlaceTexto}} &rarr;
+                        </a>
+                    </article>
+                    {{/each}}
+                </div>
+
+                <div class="canales-nota-sucursal">
+                    <p>{{contactenos.canales.notaSucursal.texto}}</p>
+                    <a href="{{contactenos.canales.notaSucursal.enlaceUrl}}">
+                        {{contactenos.canales.notaSucursal.enlaceTexto}} &rarr;
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>

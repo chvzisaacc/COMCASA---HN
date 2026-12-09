@@ -1,0 +1,236 @@
+.page-contactenos {
+    .contactenos-principal {
+        background-color: @secondary-tx-color;
+        padding: 4.5rem 0;
+        border-bottom: 1px solid fade(@primary-tx-color, 10%);
+
+        .contactenos-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.85fr;
+            gap: 3.25rem;
+            align-items: start;
+        }
+
+        .contactenos-form {
+            margin-top: 2rem;
+            background-color: @primary-bg-color;
+            border: 1px solid fade(@primary-tx-color, 10%);
+            padding: 2rem;
+
+            .form-fila-dos {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1.25rem;
+            }
+
+            .form-campo {
+                display: flex;
+                flex-direction: column;
+                margin-bottom: 1.25rem;
+
+                label {
+                    font-size: 0.78rem;
+                    font-weight: bold;
+                    letter-spacing: 0.5px;
+                    color: @primary-tx-color;
+                    margin-bottom: 0.45rem;
+                }
+
+                input,
+                select,
+                textarea {
+                    width: 100%;
+                    padding: 0.75rem 0.9rem;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 0.9rem;
+                    color: @primary-tx-color;
+                    background-color: @secondary-tx-color;
+                    border: 1px solid fade(@primary-tx-color, 20%);
+                    border-radius: 2px;
+                    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+                    &:focus {
+                        outline: none;
+                        border-color: @secondary-bg-color;
+                        box-shadow: 0 0 0 3px fade(@secondary-bg-color, 15%);
+                    }
+                }
+
+                textarea {
+                    resize: vertical;
+                    min-height: 120px;
+                }
+            }
+
+            .form-estado {
+                margin: 0 0 1.25rem 0;
+                font-size: 0.86rem;
+                line-height: 1.5;
+                min-height: 1.2rem;
+
+                &.is-error {
+                    color: #b42318;
+                    font-weight: bold;
+                }
+
+                &.is-ok {
+                    color: @alternate-bg-color;
+                    background-color: fade(@alternate-bg-color, 8%);
+                    border-left: 3px solid @alternate-bg-color;
+                    padding: 0.75rem 1rem;
+                }
+            }
+
+            .form-acciones {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.9rem;
+                align-items: center;
+
+                .form-btn-enviar {
+                    padding: 0.9rem 1.85rem;
+                    font-size: 0.85rem;
+                    border-radius: 2px;
+                    cursor: pointer;
+                    transition: background-color 0.2s ease, border-color 0.2s ease;
+
+                    &:hover {
+                        background-color: darken(@secondary-bg-color, 7%);
+                        border-color: darken(@secondary-bg-color, 7%);
+                    }
+                }
+
+                .form-btn-whatsapp {
+                    padding: 0.9rem 1.6rem;
+                    font-size: 0.85rem;
+                    font-weight: bold;
+                    color: @alternate-bg-color;
+                    background-color: transparent;
+                    border: 1px solid @alternate-bg-color;
+                    border-radius: 2px;
+                    cursor: pointer;
+                    transition: background-color 0.2s ease, color 0.2s ease;
+
+                    &:hover {
+                        background-color: @alternate-bg-color;
+                        color: @secondary-tx-color;
+                    }
+                }
+            }
+        }
+
+        .canales-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin-top: 2rem;
+        }
+
+        .canal-card {
+            background-color: @primary-bg-color;
+            border: 1px solid fade(@primary-tx-color, 10%);
+            border-left: 3px solid @secondary-bg-color;
+            padding: 1.4rem 1.5rem;
+
+            .canal-numero {
+                display: block;
+                font-size: 0.7rem;
+                font-weight: bold;
+                letter-spacing: 2px;
+                color: @secondary-bg-color;
+                margin-bottom: 0.4rem;
+            }
+
+            .canal-titulo {
+                font-family: Georgia, 'Times New Roman', serif;
+                font-size: 1.2rem;
+                font-weight: normal;
+                color: @primary-tx-color;
+                margin: 0 0 0.35rem 0;
+            }
+
+            .canal-valor {
+                font-size: 0.95rem;
+                font-weight: bold;
+                color: @alternate-bg-color;
+                margin: 0 0 0.5rem 0;
+            }
+
+            .canal-descripcion {
+                font-size: 0.84rem;
+                line-height: 1.55;
+                color: fade(@primary-tx-color, 78%);
+                margin: 0 0 0.85rem 0;
+            }
+
+            .canal-enlace {
+                font-size: 0.82rem;
+                font-weight: bold;
+                color: @secondary-bg-color;
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: darken(@secondary-bg-color, 10%);
+                }
+            }
+        }
+
+        .canales-nota-sucursal {
+            margin-top: 1.5rem;
+            padding: 1.25rem 1.5rem;
+            background-color: @alternate-bg-color;
+            color: @alternate-tx-color;
+
+            p {
+                font-size: 0.84rem;
+                line-height: 1.55;
+                margin: 0 0 0.65rem 0;
+            }
+
+            a {
+                font-size: 0.82rem;
+                font-weight: bold;
+                color: @secondary-bg-color;
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: @secondary-tx-color;
+                }
+            }
+        }
+    }
+
+    @media (max-width: @media_breakpoints[laptop]) {
+        .contactenos-principal .contactenos-grid {
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[tablet]) {
+        .contactenos-principal {
+            padding: 3rem 0;
+
+            .contactenos-form {
+                padding: 1.4rem;
+
+                .form-fila-dos {
+                    grid-template-columns: 1fr;
+                    gap: 0;
+                }
+
+                .form-acciones {
+                    flex-direction: column;
+
+                    .form-btn-enviar,
+                    .form-btn-whatsapp {
+                        width: 100%;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
