@@ -31,17 +31,25 @@
                 <h3 class="mapa-titulo">{{sucursal.informacion.mapa.titulo}}</h3>
                 <div class="sucursal-acento-linea"></div>
                 <p class="mapa-descripcion">{{sucursal.informacion.mapa.descripcion}}</p>
-                <a href="{{sucursal.informacion.mapa.botonUrl}}" target="_blank" rel="noopener" class="button mapa-cta">
-                    {{sucursal.informacion.mapa.botonTexto}} &rarr;
-                </a>
+                <ul class="mapa-referencias">
+                    {{#each sucursal.informacion.mapa.referencias}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
+                <div class="mapa-acciones">
+                    <a href="{{sucursal.informacion.mapa.botonUrl}}" target="_blank" rel="noopener" class="button mapa-cta">
+                        {{sucursal.informacion.mapa.botonTexto}} &rarr;
+                    </a>
+                    <a href="{{sucursal.informacion.mapa.botonSecundarioUrl}}" target="_blank" rel="noopener" class="mapa-enlace-secundario">
+                        {{sucursal.informacion.mapa.botonSecundarioTexto}} &rarr;
+                    </a>
+                </div>
             </div>
             <div class="mapa-marco">
-                <iframe
-                    src="{{sucursal.informacion.mapa.iframeSrc}}"
-                    title="{{sucursal.informacion.mapa.iframeTitle}}"
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
+                <img
+                    src="{{sucursal.informacion.mapa.imagen}}"
+                    alt="{{sucursal.informacion.mapa.imagenAlt}}"
+                    loading="lazy" />
             </div>
         </div>
     </div>

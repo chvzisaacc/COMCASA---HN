@@ -3,14 +3,14 @@ const sucursalPageData = {
         hero: {
             breadcrumbInicio: "Inicio",
             breadcrumbActual: "Sucursal",
-            etiqueta: "NUESTRA SUCURSAL",
+            etiqueta: "NUESTRA SUCURSAL · TEGUCIGALPA",
             titulo: "Visita nuestra sala de exhibición y taller.",
-            descripcion: "Conoce en persona nuestra colección de mármol, granito, cantera, travertino, laja y piedra caliza 100% hondureña. Recibe asesoría técnica directa para tu proyecto residencial o comercial.",
+            descripcion: "“No pinte, no repelle... enchape.” Conoce en persona nuestra piedra 100% natural para pisos, paredes, muros perimetrales, fuentes y más. Recibe asesoría técnica directa en nuestra sucursal del Anillo Periférico Sur.",
             imagen: "./images/sucursal/sucursal-showroom.jpg",
             imagenAlt: "Sala de exhibición de piedra natural en la sucursal de COMCASA HN",
             destacados: [
-                { valor: "Tegucigalpa", etiqueta: "M.D.C., Honduras" },
-                { valor: "80 m²/día", etiqueta: "Capacidad de corte" },
+                { valor: "Anillo Periférico", etiqueta: "Sur, Tegucigalpa" },
+                { valor: "2245-5400", etiqueta: "Teléfono sucursal" },
                 { valor: "100%", etiqueta: "Piedra natural" }
             ]
         },
@@ -20,12 +20,13 @@ const sucursalPageData = {
             tarjetas: [
                 {
                     numero: "01",
-                    titulo: "Ubicación",
+                    titulo: "Dirección exacta",
                     lineas: [
-                        "Tegucigalpa, M.D.C., Francisco Morazán, Honduras.",
-                        "Dirección exacta por confirmar con nuestro equipo comercial antes de tu visita."
+                        "Anillo Periférico Sur, 400 mts adelante del Nuevo Local de Larach & Cía.",
+                        "Entre Yonker Gutiérrez y Gasolinera Texaco Nuevo Mundo.",
+                        "Tegucigalpa, M.D.C., Francisco Morazán, Honduras."
                     ],
-                    nota: "Contamos con área de estacionamiento para clientes y acceso para vehículos de carga."
+                    nota: "Referencias cercanas: Mega Larach Periférico, La Colonia #29, Parque Empresarial Periférico, HCH TV y Gasolinera Los Olivos."
                 },
                 {
                     numero: "02",
@@ -35,45 +36,53 @@ const sucursalPageData = {
                         "Sábados: 9:00 a.m. – 2:00 p.m.",
                         "Domingos: Cerrado"
                     ],
-                    nota: "Atención con cita previa disponible para constructoras y arquitectos."
+                    nota: "Contamos con estacionamiento para clientes y atención con cita previa para constructoras y arquitectos."
                 },
                 {
                     numero: "03",
                     titulo: "Atención directa",
                     lineas: [
-                        "Teléfono / WhatsApp: +504 3149-9649",
+                        "Teléfono sucursal: +504 2245-5400",
+                        "WhatsApp: +504 3149-9649",
                         "Correo: hncomcasa@gmail.com"
                     ],
-                    nota: "Confirma disponibilidad de lotes y coordina tu visita o retiro de pedido.",
+                    nota: "Confirma disponibilidad de lotes y coordina tu visita o retiro de pedido directamente en sucursal.",
                     enlaceTexto: "Escribir por WhatsApp",
-                    enlaceUrl: "https://wa.me/50431499649?text=Hola%20COMCASA%20HN%2C%20quisiera%20coordinar%20una%20visita%20a%20la%20sucursal."
+                    enlaceUrl: "https://wa.me/50431499649?text=Hola%20COMCASA%20HN%2C%20quisiera%20coordinar%20una%20visita%20a%20la%20sucursal%20del%20Anillo%20Perif%C3%A9rico%20Sur."
                 }
             ],
             mapa: {
                 etiqueta: "CÓMO LLEGAR",
-                titulo: "Ubicados en Tegucigalpa, M.D.C.",
-                descripcion: "Desde nuestra sede central atendemos clientes particulares, estudios de arquitectura y proyectos de construcción en todo el país, coordinando envíos seguros directo a obra.",
-                iframeSrc: "https://www.openstreetmap.org/export/embed.html?bbox=-87.2650%2C14.0450%2C-87.1450%2C14.1250&layer=mapnik",
-                iframeTitle: "Mapa de ubicación de COMCASA HN en Tegucigalpa, Honduras",
-                botonTexto: "Solicitar ubicación por WhatsApp",
-                botonUrl: "https://wa.me/50431499649?text=Hola%20COMCASA%20HN%2C%20%C2%BFme%20pueden%20compartir%20la%20ubicaci%C3%B3n%20exacta%20de%20la%20sucursal%3F"
+                titulo: "Anillo Periférico Sur, Tegucigalpa",
+                descripcion: "Encuéntranos a 400 metros adelante del Nuevo Local de Larach & Cía, entre Yonker Gutiérrez y Gasolinera Texaco Nuevo Mundo. Acceso directo sobre el Anillo Periférico para vehículos particulares y de carga.",
+                imagen: "./images/sucursal/mapa-ubicacion-comcasa.jpg",
+                imagenAlt: "Mapa de ubicación de COMCASA HN en Anillo Periférico Sur, Tegucigalpa",
+                referencias: [
+                    "A 400 mts de Mega Larach Periférico",
+                    "Entre Yonker Gutiérrez y Texaco Nuevo Mundo",
+                    "Cerca de La Colonia #29 y Gasolinera Los Olivos"
+                ],
+                botonTexto: "Abrir en Google Maps",
+                botonUrl: "https://www.google.com/maps/search/?api=1&query=Anillo+Periferico+Sur+Texaco+Nuevo+Mundo+Tegucigalpa+Honduras",
+                botonSecundarioTexto: "Pedir ubicación por WhatsApp",
+                botonSecundarioUrl: "https://wa.me/50431499649?text=Hola%20COMCASA%20HN%2C%20%C2%BFme%20pueden%20compartir%20el%20pin%20de%20ubicaci%C3%B3n%20de%20la%20sucursal%3F"
             }
         },
         espacios: {
             etiqueta: "02 / NUESTRAS INSTALACIONES",
             titulo: "Recorre los espacios de nuestra sucursal.",
-            descripcion: "Cada área está pensada para que evalúes texturas, tonalidades y acabados reales antes de tomar una decisión para tu obra.",
+            descripcion: "Cada área está pensada para que evalúes texturas, tonalidades y acabados reales de piedra para pisos, paredes, muros perimetrales y fuentes antes de decidir para tu obra.",
             galeria: [
                 {
                     numero: "01 / FACHADA Y ACCESO",
-                    titulo: "Recepción y estacionamiento",
-                    descripcion: "Ingreso cómodo para clientes y transporte de materiales, con exhibición exterior de enchapes rústicos y piedra natural.",
+                    titulo: "Recepción sobre Anillo Periférico Sur",
+                    descripcion: "Ingreso cómodo para clientes y transporte de materiales, con exhibición exterior de enchapes rústicos y piedra 100% natural.",
                     imagen: "./images/sucursal/sucursal-fachada.jpg",
                     imagenAlt: "Fachada principal y entrada de la sucursal de COMCASA HN"
                 },
                 {
                     numero: "02 / SALA DE EXHIBICIÓN",
-                    titulo: "Muestrario de piedra natural",
+                    titulo: "Muestrario de piedra para enchape",
                     descripcion: "Compara vetas, formatos y acabados de mármol, travertino, pizarra, laja y piedra caliza bajo iluminación natural y cálida.",
                     imagen: "./images/sucursal/sucursal-showroom.jpg",
                     imagenAlt: "Interior de la sala de exhibición con muestras de mármol, travertino y pizarra"
@@ -101,7 +110,7 @@ const sucursalPageData = {
                 {
                     numero: "01",
                     titulo: "Asesoría personalizada",
-                    descripcion: "Te ayudamos a elegir el tipo de piedra ideal según uso: fachadas, pisos, muros interiores, terrazas o áreas húmedas."
+                    descripcion: "Te ayudamos a elegir el tipo de piedra ideal según uso: pisos, paredes, muros perimetrales, fachadas, fuentes o áreas húmedas."
                 },
                 {
                     numero: "02",
@@ -116,16 +125,16 @@ const sucursalPageData = {
                 {
                     numero: "04",
                     titulo: "Retiro y coordinación logística",
-                    descripcion: "Puedes retirar tu pedido directamente en sucursal o programar la entrega a domicilio y a obra en todo Honduras."
+                    descripcion: "Puedes retirar tu pedido directamente en Anillo Periférico Sur o programar la entrega a domicilio y a obra en todo Honduras."
                 }
             ]
         },
         cta: {
             etiqueta: "AGENDA TU VISITA",
             titulo: "¿Quieres ver la piedra en persona antes de cotizar?",
-            descripcion: "Escríbenos para confirmar horario, preparar las muestras que necesitas o coordinar una reunión técnica con tu arquitecto o constructora.",
+            descripcion: "Llámanos al 2245-5400 o escríbenos por WhatsApp al +504 3149-9649 para preparar las muestras que necesitas o coordinar una reunión técnica con tu arquitecto o constructora.",
             botonPrincipalTexto: "Agendar por WhatsApp",
-            botonPrincipalUrl: "https://wa.me/50431499649?text=Hola%20COMCASA%20HN%2C%20deseo%20agendar%20una%20visita%20a%20la%20sucursal.",
+            botonPrincipalUrl: "https://wa.me/50431499649?text=Hola%20COMCASA%20HN%2C%20deseo%20agendar%20una%20visita%20a%20la%20sucursal%20del%20Anillo%20Perif%C3%A9rico%20Sur.",
             botonSecundarioTexto: "Ir a Contáctenos",
             botonSecundarioUrl: "contactenos.html"
         }
