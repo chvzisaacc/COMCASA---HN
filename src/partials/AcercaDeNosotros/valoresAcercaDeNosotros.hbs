@@ -1,0 +1,15 @@
+<section class="acerca-valores">
+  <div class="container">
+    <h2 class="titulo-seccion">{{valoresTrabajo.titulo}}</h2>
+
+    <div class="valores-grid">
+      {{#each valoresTrabajo.valores}}
+        <div class="valor-item">
+          <span class="valor-indice">0{{@index}}</span>
+          <h3 class="valor-titulo">{{this.titulo}}</h3>
+          <p class="valor-descripcion">{{this.descripcion}}</p>
+        </div>
+      {{/each}}
+    </div>
+  </div>
+</section>

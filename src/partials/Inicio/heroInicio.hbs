@@ -1,33 +1,33 @@
-<section class="hero-index" style="background-image: url('{{heroIndex.backgroundImage}}');">
+<section class="hero-index" style="background-image: url('{{heroInicio.backgroundImage}}');">
   <div class="hero-overlay"></div>
 
   <div class="hero-container">
     <div class="hero-content">
-      <span class="hero-eyebrow">{{heroIndex.eyebrow}}</span>
+      <span class="hero-eyebrow">{{heroInicio.eyebrow}}</span>
       
-      <h1 class="hero-title">{{heroIndex.title}}</h1>
+      <h1 class="hero-title">{{heroInicio.title}}</h1>
       
       <p class="hero-subtitle">
-        {{heroIndex.subtitleLine1}}<br>
-        {{heroIndex.subtitleLine2}}
+        {{heroInicio.subtitleLine1}}<br>
+        {{heroInicio.subtitleLine2}}
       </p>
 
       <div class="hero-actions">
-        <a href="{{heroIndex.primaryCta.url}}" class="button hero-btn-primary">
-          {{heroIndex.primaryCta.label}} &rarr;
+        <a href="{{heroInicio.primaryCta.url}}" class="button hero-btn-primary">
+          {{heroInicio.primaryCta.label}} &rarr;
         </a>
-        <a href="{{heroIndex.secondaryCta.url}}" class="button hero-btn-secondary">
-          {{heroIndex.secondaryCta.label}}
+        <a href="{{heroInicio.secondaryCta.url}}" class="button hero-btn-secondary">
+          {{heroInicio.secondaryCta.label}}
         </a>
       </div>
 
-      <p class="hero-footnote">{{heroIndex.footnote}}</p>
+      <p class="hero-footnote">{{heroInicio.footnote}}</p>
     </div>
 
-    {{#if heroIndex.badge}}
+    {{#if heroInicio.badge}}
       <div class="hero-badge">
-        <span class="badge-eyebrow">{{heroIndex.badge.eyebrow}}</span>
-        <p class="badge-text">{{heroIndex.badge.text}}</p>
+        <span class="badge-eyebrow">{{heroInicio.badge.eyebrow}}</span>
+        <p class="badge-text">{{heroInicio.badge.text}}</p>
       </div>
     {{/if}}
   </div>

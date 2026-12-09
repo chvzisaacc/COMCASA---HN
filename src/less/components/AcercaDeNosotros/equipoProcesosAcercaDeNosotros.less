@@ -1,0 +1,162 @@
+.acerca-equipo-proceso {
+  width: 100%;
+
+  .titulo-seccion {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    color: @primary-tx-color;
+    margin: 0 0 2.5rem 0;
+  }
+
+  .bloque-equipo {
+    background-color: darken(@primary-bg-color, 7%);
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+
+    .equipo-banner {
+      margin-bottom: 2.75rem;
+      padding: 0.65rem;
+      background-color: @secondary-tx-color;
+      border: 1px solid fade(@primary-tx-color, 10%);
+
+      img {
+        width: 100%;
+        height: 440px;
+        object-fit: cover;
+        object-position: center center;
+        display: block;
+      }
+    }
+
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+      margin-bottom: 2rem;
+
+      .area-item {
+        .area-titulo {
+          font-family: Georgia, 'Times New Roman', serif;
+          font-size: 1.35rem;
+          font-weight: normal;
+          color: @primary-tx-color;
+          margin: 0 0 0.75rem 0;
+        }
+
+        .area-descripcion {
+          font-size: 0.82rem;
+          line-height: 1.65;
+          color: fade(@primary-tx-color, 82%);
+          margin: 0;
+        }
+      }
+    }
+
+    .nota-equipo {
+      font-size: 0.68rem;
+      color: fade(@primary-tx-color, 60%);
+      margin: 0;
+      padding-top: 1.25rem;
+      border-top: 1px solid fade(@primary-tx-color, 12%);
+    }
+  }
+
+  .bloque-proceso {
+    background-color: @primary-bg-color;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+
+    .pasos-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+
+      .paso-item {
+        background-color: @secondary-tx-color;
+        border: 1px solid fade(@primary-tx-color, 10%);
+        padding: 1.75rem 1.5rem;
+        transition: border-color 0.2s ease, transform 0.2s ease;
+
+        &:hover {
+          border-color: @secondary-bg-color;
+          transform: translateY(-2px);
+        }
+
+        .paso-numero {
+          display: block;
+          font-family: Georgia, 'Times New Roman', serif;
+          font-size: 1.5rem;
+          color: @secondary-bg-color;
+          margin-bottom: 0.85rem;
+        }
+
+        .paso-titulo {
+          font-size: 0.9rem;
+          font-weight: bold;
+          color: @primary-tx-color;
+          margin: 0 0 0.65rem 0;
+        }
+
+        .paso-descripcion {
+          font-size: 0.8rem;
+          line-height: 1.65;
+          color: fade(@primary-tx-color, 82%);
+          margin: 0;
+        }
+      }
+    }
+  }
+
+  @media (max-width: @media_breakpoints[laptop]) {
+    .bloque-equipo .equipo-banner img {
+      height: 360px;
+    }
+
+    .bloque-proceso .pasos-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+    }
+  }
+
+  @media (max-width: @media_breakpoints[tablet]) {
+    .titulo-seccion {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .bloque-equipo {
+      padding-top: 3.5rem;
+      padding-bottom: 3.5rem;
+
+      .equipo-banner img {
+        height: 280px;
+      }
+
+      .areas-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+    }
+
+    .bloque-proceso {
+      padding-top: 3.5rem;
+      padding-bottom: 3.5rem;
+    }
+  }
+
+  @media (max-width: @media_breakpoints[movil]) {
+    .bloque-equipo .equipo-banner {
+      padding: 0.4rem;
+
+      img {
+        height: 220px;
+      }
+    }
+
+    .bloque-proceso .pasos-grid {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+  }
+}
