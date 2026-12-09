@@ -6,7 +6,7 @@ const sucursalPageData = {
             etiqueta: "NUESTRA SUCURSAL · TEGUCIGALPA",
             titulo: "Conoce nuestra sucursal en Anillo Periférico Sur.",
             descripcion: "Encuentra nuestra sede principal en Tegucigalpa, M.D.C., equipada con sala de exhibición de piedra 100% natural, taller de corte y patio de materiales con acceso para clientes y carga.",
-            imagen: "./images/sucursal/sucursal-showroom.jpg",
+            imagen: "./src/images/sucursal/sucursal-showroom.jpg",
             imagenAlt: "Sala de exhibición de piedra natural en la sucursal de COMCASA HN",
             destacados: [
                 { valor: "Anillo Periférico", etiqueta: "Sur, Tegucigalpa" },
@@ -43,7 +43,7 @@ const sucursalPageData = {
                 etiqueta: "CÓMO LLEGAR",
                 titulo: "Anillo Periférico Sur, Tegucigalpa",
                 descripcion: "Ubicados a 400 metros adelante del Nuevo Local de Larach & Cía, entre Yonker Gutiérrez y Gasolinera Texaco Nuevo Mundo, con acceso directo sobre el Anillo Periférico.",
-                imagen: "./images/sucursal/mapa-ubicacion-comcasa.jpg",
+                imagen: "./src/images/sucursal/mapa-ubicacion-comcasa.jpg",
                 imagenAlt: "Mapa de ubicación de COMCASA HN en Anillo Periférico Sur, Tegucigalpa",
                 referencias: [
                     "A 400 mts de Mega Larach Periférico",
@@ -63,28 +63,28 @@ const sucursalPageData = {
                     numero: "01 / FACHADA Y ACCESO",
                     titulo: "Entrada sobre Anillo Periférico Sur",
                     descripcion: "Ingreso directo y estacionamiento amplio para clientes y vehículos de carga, con exhibición exterior de piedra natural.",
-                    imagen: "./images/sucursal/sucursal-fachada.jpg",
+                    imagen: "./src/images/sucursal/sucursal-fachada.jpg",
                     imagenAlt: "Fachada principal y entrada de la sucursal de COMCASA HN"
                 },
                 {
                     numero: "02 / SALA DE EXHIBICIÓN",
                     titulo: "Muestrario presencial",
                     descripcion: "Área interior con exhibidores de mármol, travertino, pizarra, laja y piedra caliza para apreciar tonos y texturas reales.",
-                    imagen: "./images/sucursal/sucursal-showroom.jpg",
+                    imagen: "./src/images/sucursal/sucursal-showroom.jpg",
                     imagenAlt: "Interior de la sala de exhibición en la sucursal de COMCASA HN"
                 },
                 {
                     numero: "03 / TALLER",
                     titulo: "Área de transformación y corte",
                     descripcion: "Espacio técnico dentro de la sucursal destinado al dimensionado y acabado de piezas de piedra natural.",
-                    imagen: "./images/sucursal/sucursal-taller.jpg",
+                    imagen: "./src/images/sucursal/sucursal-taller.jpg",
                     imagenAlt: "Taller de corte de piedra natural en la sucursal de COMCASA HN"
                 },
                 {
                     numero: "04 / PATIO DE MATERIALES",
                     titulo: "Zona de inventario y carga",
                     descripcion: "Patio organizado con tarimas de laja, enchapes y bloques listos para retiro directo en sucursal.",
-                    imagen: "./images/sucursal/sucursal-patio.jpg",
+                    imagen: "./src/images/sucursal/sucursal-patio.jpg",
                     imagenAlt: "Patio de materiales en la sucursal de COMCASA HN"
                 }
             ]
