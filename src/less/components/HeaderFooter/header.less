@@ -1,35 +1,35 @@
-.site-header {
+.sitio-encabezado {
     background-color: @alternate-bg-color;
     color: @alternate-tx-color;
     width: 100%;
 
-    .main-header {
-        .main-header-content {
+    .encabezado-principal {
+        .encabezado-contenido {
             display: flex;
             justify-content: space-between;
             align-items: center;
             width: 100%;
             padding: 1.25rem 2rem;
 
-            .brand-logo {
+            .marca-enlace {
                 text-decoration: none;
                 display: flex;
                 align-items: center;
                 gap: 1rem;
 
-                .brand-logo-img {
+                .marca-imagen {
                     height: 72px;
                     width: auto;
                     display: block;
                     border-radius: 8px;
                 }
 
-                .brand-text {
+                .marca-texto {
                     display: flex;
                     flex-direction: column;
                 }
 
-                .brand-title {
+                .marca-titulo {
                     font-family: Georgia, 'Times New Roman', serif;
                     font-size: 2rem;
                     font-weight: normal;
@@ -38,7 +38,7 @@
                     letter-spacing: 0.5px;
                 }
 
-                .brand-subtitle {
+                .marca-subtitulo {
                     font-size: 0.65rem;
                     font-weight: bold;
                     color: @alternate-tx-color;
@@ -48,7 +48,7 @@
                 }
             }
 
-            .header-cta {
+            .encabezado-boton {
                 padding: 0.85rem 2.25rem;
                 font-size: 0.85rem;
                 border-radius: 2px;
@@ -62,16 +62,16 @@
         }
     }
 
-    .main-nav {
+    .navegacion-principal {
         width: 100%;
         border-top: 1px solid fade(@alternate-tx-color, 12%);
 
-        .nav-container {
+        .navegacion-contenedor {
             width: 100%;
             padding: 0 2rem;
         }
 
-        .nav-list {
+        .navegacion-lista {
             list-style: none;
             margin: 0;
             padding: 0;
@@ -80,7 +80,7 @@
             align-items: center;
             width: 100%;
 
-            .nav-item {
+            .navegacion-item {
                 a {
                     display: block;
                     padding: 0.75rem 0.25rem 1rem;
@@ -96,7 +96,7 @@
                     }
                 }
 
-                &.active a {
+                &.activo a {
                     color: @secondary-bg-color;
 
                     &::after {
@@ -114,14 +114,14 @@
     }
 
     @media (max-width: @media_breakpoints[laptop]) {
-        .main-nav {
-            .nav-list {
+        .navegacion-principal {
+            .navegacion-lista {
                 flex-wrap: wrap;
                 justify-content: center;
                 gap: 0.25rem 1rem;
                 padding-bottom: 0.5rem;
 
-                .nav-item a {
+                .navegacion-item a {
                     padding: 0.5rem 0.25rem;
                 }
             }
@@ -129,24 +129,24 @@
     }
 
     @media (max-width: @media_breakpoints[tablet]) {
-        .main-header {
-            .main-header-content {
+        .encabezado-principal {
+            .encabezado-contenido {
                 flex-direction: column;
                 gap: 1.25rem;
                 text-align: center;
             }
 
-            .brand-logo {
+            .marca-enlace {
                 align-items: center;
             }
 
-            .header-cta {
+            .encabezado-boton {
                 width: 100%;
             }
         }
 
-        .main-nav {
-            .nav-list {
+        .navegacion-principal {
+            .navegacion-lista {
                 justify-content: flex-start;
                 flex-wrap: nowrap;
                 overflow-x: auto;
@@ -163,33 +163,33 @@
     }
 
     @media (max-width: @media_breakpoints[movil]) {
-        .main-header {
-            .main-header-content {
+        .encabezado-principal {
+            .encabezado-contenido {
                 padding-top: 1.15rem;
                 padding-bottom: 1rem;
             }
 
-            .brand-logo {
-                .brand-title {
+            .marca-enlace {
+                .marca-titulo {
                     font-size: 1.85rem;
                 }
 
-                .brand-subtitle {
+                .marca-subtitulo {
                     letter-spacing: 2.2px;
                 }
             }
 
-            .header-cta {
+            .encabezado-boton {
                 padding: 0.75rem 1rem;
                 font-size: 0.8rem;
             }
         }
 
-        .main-nav {
-            .nav-list {
+        .navegacion-principal {
+            .navegacion-lista {
                 gap: 1rem;
 
-                .nav-item a {
+                .navegacion-item a {
                     font-size: 0.75rem;
                     padding: 0.65rem 0.15rem 0.85rem;
                 }
