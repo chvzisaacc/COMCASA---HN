@@ -1,0 +1,105 @@
+.page-contactenos {
+    .contactenos-antetitulo {
+        display: block;
+        font-size: 0.7rem;
+        font-weight: bold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: @secondary-bg-color;
+        margin-bottom: 0.9rem;
+    }
+
+    .contactenos-acento-linea {
+        width: 48px;
+        height: 2px;
+        background-color: @secondary-bg-color;
+        margin: 1.4rem 0;
+    }
+
+    .seccion-titulo {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 2rem;
+        font-weight: normal;
+        line-height: 1.2;
+        color: @primary-tx-color;
+        margin: 0;
+    }
+
+    .seccion-descripcion {
+        font-size: 0.94rem;
+        line-height: 1.65;
+        color: fade(@primary-tx-color, 80%);
+        margin: 0.85rem 0 0 0;
+    }
+
+    .contactenos-hero {
+        background-color: @primary-bg-color;
+        padding: 2rem 0 4rem 0;
+        border-bottom: 1px solid fade(@primary-tx-color, 10%);
+
+        .contactenos-ruta {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.82rem;
+            color: fade(@primary-tx-color, 65%);
+            margin-bottom: 2.25rem;
+
+            a {
+                color: fade(@primary-tx-color, 65%);
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: @secondary-bg-color;
+                }
+            }
+        }
+
+        .contactenos-hero-contenido {
+            max-width: 660px;
+
+            .contactenos-titulo {
+                font-family: Georgia, 'Times New Roman', serif;
+                font-size: 2.9rem;
+                font-weight: normal;
+                line-height: 1.12;
+                color: @primary-tx-color;
+                margin: 0;
+            }
+
+            .contactenos-descripcion {
+                font-size: 0.96rem;
+                line-height: 1.65;
+                color: fade(@primary-tx-color, 82%);
+                margin: 0;
+            }
+        }
+    }
+
+    @media (max-width: @media_breakpoints[laptop]) {
+        .contactenos-hero .contactenos-hero-contenido .contactenos-titulo {
+            font-size: 2.4rem;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[tablet]) {
+        .seccion-titulo {
+            font-size: 1.75rem;
+        }
+
+        .contactenos-hero {
+            padding: 1.5rem 0 3rem 0;
+
+            .contactenos-ruta {
+                margin-bottom: 1.5rem;
+            }
+        }
+    }
+
+    @media (max-width: @media_breakpoints[movil]) {
+        .contactenos-hero .contactenos-hero-contenido .contactenos-titulo {
+            font-size: 2rem;
+        }
+    }
+}

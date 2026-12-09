@@ -1,5 +1,6 @@
 import indexPageData from './pages/indexPages.js';
 import sucursalPageData from './pages/sucursalPage.js';
+import contactenosPageData from './pages/contactenosPage.js';
 
 function getAllPageContext() {
     return {
@@ -23,6 +24,7 @@ export default function getPageContext() {
     return {
         ...getAllPageContext(),
         ...indexPageData,
-        ...sucursalPageData
+        ...sucursalPageData,
+        ...contactenosPageData
     };
 }
