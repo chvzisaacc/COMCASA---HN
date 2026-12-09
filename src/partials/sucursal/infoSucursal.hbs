@@ -1,0 +1,48 @@
+<section class="sucursal-info">
+    <div class="container">
+        <div class="seccion-encabezado">
+            <span class="sucursal-antetitulo">{{sucursal.informacion.etiqueta}}</span>
+            <h2 class="seccion-titulo">{{sucursal.informacion.titulo}}</h2>
+        </div>
+
+        <div class="info-tarjetas-grid">
+            {{#each sucursal.informacion.tarjetas}}
+            <article class="info-tarjeta">
+                <span class="tarjeta-numero">{{this.numero}}</span>
+                <h3 class="tarjeta-titulo">{{this.titulo}}</h3>
+                <ul class="tarjeta-lista">
+                    {{#each this.lineas}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
+                <p class="tarjeta-nota">{{this.nota}}</p>
+                {{#if this.enlaceUrl}}
+                <a href="{{this.enlaceUrl}}" target="_blank" rel="noopener" class="tarjeta-enlace">
+                    {{this.enlaceTexto}} &rarr;
+                </a>
+                {{/if}}
+            </article>
+            {{/each}}
+        </div>
+
+        <div class="sucursal-mapa-bloque">
+            <div class="mapa-texto">
+                <span class="sucursal-antetitulo">{{sucursal.informacion.mapa.etiqueta}}</span>
+                <h3 class="mapa-titulo">{{sucursal.informacion.mapa.titulo}}</h3>
+                <div class="sucursal-acento-linea"></div>
+                <p class="mapa-descripcion">{{sucursal.informacion.mapa.descripcion}}</p>
+                <a href="{{sucursal.informacion.mapa.botonUrl}}" target="_blank" rel="noopener" class="button mapa-cta">
+                    {{sucursal.informacion.mapa.botonTexto}} &rarr;
+                </a>
+            </div>
+            <div class="mapa-marco">
+                <iframe
+                    src="{{sucursal.informacion.mapa.iframeSrc}}"
+                    title="{{sucursal.informacion.mapa.iframeTitle}}"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
