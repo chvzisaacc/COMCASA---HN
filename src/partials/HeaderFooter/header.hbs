@@ -1,23 +1,23 @@
-<header class="site-header">
-    <div class="main-header">
-        <div class="main-header-content">
-            <a href="{{header.brand.url}}" class="brand-logo">
-                <img src="{{header.brand.logo}}" alt="{{header.brand.title}}" class="brand-logo-img" />
-                <div class="brand-text">
-                    <span class="brand-title">{{header.brand.title}}</span>
-                    <span class="brand-subtitle">{{header.brand.subtitle}}</span>
+<header class="sitio-encabezado">
+    <div class="encabezado-principal">
+        <div class="encabezado-contenido">
+            <a href="{{header.brand.url}}" class="marca-enlace">
+                <img src="{{header.brand.logo}}" alt="{{header.brand.title}}" class="marca-imagen" />
+                <div class="marca-texto">
+                    <span class="marca-titulo">{{header.brand.title}}</span>
+                    <span class="marca-subtitulo">{{header.brand.subtitle}}</span>
                 </div>
             </a>
 
-            <a href="{{header.cta.url}}" class="button header-cta">{{header.cta.label}}</a>
+            <a href="{{header.cta.url}}" class="button encabezado-boton">{{header.cta.label}}</a>
         </div>
     </div>
 
-    <nav class="main-nav">
-        <div class="nav-container">
-            <ul class="nav-list">
+    <nav class="navegacion-principal">
+        <div class="navegacion-contenedor">
+            <ul class="navegacion-lista">
                 {{#each header.navigation}}
-                <li class="nav-item {{#if this.active}}active{{/if}}">
+                <li class="navegacion-item {{#if this.active}}activo{{/if}}">
                     <a href="{{this.url}}">{{this.label}}</a>
                 </li>
                 {{/each}}

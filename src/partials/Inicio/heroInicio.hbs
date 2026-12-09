@@ -1,34 +1,34 @@
-<section class="hero-index" style="background-image: url('{{heroInicio.backgroundImage}}');">
-  <div class="hero-overlay"></div>
+<section class="portada-inicio" style="background-image: url('{{heroInicio.backgroundImage}}');">
+    <div class="portada-capa"></div>
 
-  <div class="hero-container">
-    <div class="hero-content">
-      <span class="hero-eyebrow">{{heroInicio.eyebrow}}</span>
-      
-      <h1 class="hero-title">{{heroInicio.title}}</h1>
-      
-      <p class="hero-subtitle">
-        {{heroInicio.subtitleLine1}}<br>
-        {{heroInicio.subtitleLine2}}
-      </p>
+    <div class="portada-contenedor">
+        <div class="portada-contenido">
+            <span class="portada-antetitulo">{{heroInicio.eyebrow}}</span>
 
-      <div class="hero-actions">
-        <a href="{{heroInicio.primaryCta.url}}" class="button hero-btn-primary">
-          {{heroInicio.primaryCta.label}} &rarr;
-        </a>
-        <a href="{{heroInicio.secondaryCta.url}}" class="button hero-btn-secondary">
-          {{heroInicio.secondaryCta.label}}
-        </a>
-      </div>
+            <h1 class="portada-titulo">{{heroInicio.title}}</h1>
 
-      <p class="hero-footnote">{{heroInicio.footnote}}</p>
+            <p class="portada-subtitulo">
+                {{heroInicio.subtitleLine1}}<br>
+                {{heroInicio.subtitleLine2}}
+            </p>
+
+            <div class="portada-acciones">
+                <a href="{{heroInicio.primaryCta.url}}" class="button portada-boton-primario">
+                    {{heroInicio.primaryCta.label}} &rarr;
+                </a>
+                <a href="{{heroInicio.secondaryCta.url}}" class="button portada-boton-secundario">
+                    {{heroInicio.secondaryCta.label}}
+                </a>
+            </div>
+
+            <p class="portada-nota">{{heroInicio.footnote}}</p>
+        </div>
+
+        {{#if heroInicio.badge}}
+        <div class="portada-insignia">
+            <span class="insignia-antetitulo">{{heroInicio.badge.eyebrow}}</span>
+            <p class="insignia-texto">{{heroInicio.badge.text}}</p>
+        </div>
+        {{/if}}
     </div>
-
-    {{#if heroInicio.badge}}
-      <div class="hero-badge">
-        <span class="badge-eyebrow">{{heroInicio.badge.eyebrow}}</span>
-        <p class="badge-text">{{heroInicio.badge.text}}</p>
-      </div>
-    {{/if}}
-  </div>
 </section>
