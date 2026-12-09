@@ -14,22 +14,22 @@ const comoComprarPageData = {
                 {
                     numero: "01 / Elige tu piedra",
                     descripcion: "Explora piedra caliza y pizarra en modalidad rústica o con corte a medida para tu espacio.",
-                    icono: "lupa"
+                    esLupa: true
                 },
                 {
                     numero: "02 / Cuéntanos tu proyecto",
                     descripcion: "Comparte el tipo de aplicación, medidas deseadas (hasta 50 cm de largo) y ubicación de entrega.",
-                    icono: "mensaje"
+                    esMensaje: true
                 },
                 {
                     numero: "03 / Recibe tu cotización",
                     descripcion: "Definimos tipo de piedra, acabado rústico o pulido, cantidades y tiempos según tu obra.",
-                    icono: "regla"
+                    esRegla: true
                 },
                 {
                     numero: "04 / Hagámoslo realidad",
                     descripcion: "Confirmas tu pedido, preparamos tu lote con control de calidad y coordinamos la entrega.",
-                    icono: "camion"
+                    esCamion: true
                 }
             ]
         },
