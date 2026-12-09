@@ -1,0 +1,156 @@
+.page-sucursal {
+    .sucursal-info {
+        background-color: @secondary-tx-color;
+        padding: 4.5rem 0;
+        border-bottom: 1px solid fade(@primary-tx-color, 10%);
+
+        .info-tarjetas-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .info-tarjeta {
+            background-color: @primary-bg-color;
+            border: 1px solid fade(@primary-tx-color, 10%);
+            border-top: 3px solid @secondary-bg-color;
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+
+            .tarjeta-numero {
+                font-size: 0.72rem;
+                font-weight: bold;
+                letter-spacing: 2px;
+                color: @secondary-bg-color;
+                margin-bottom: 0.65rem;
+            }
+
+            .tarjeta-titulo {
+                font-family: Georgia, 'Times New Roman', serif;
+                font-size: 1.35rem;
+                font-weight: normal;
+                color: @primary-tx-color;
+                margin: 0 0 1rem 0;
+            }
+
+            .tarjeta-lista {
+                list-style: none;
+                padding: 0;
+                margin: 0 0 1rem 0;
+
+                li {
+                    font-size: 0.9rem;
+                    line-height: 1.6;
+                    color: @primary-tx-color;
+                    margin-bottom: 0.35rem;
+                }
+            }
+
+            .tarjeta-nota {
+                font-size: 0.8rem;
+                line-height: 1.55;
+                color: fade(@primary-tx-color, 72%);
+                margin: auto 0 0 0;
+                padding-top: 0.9rem;
+                border-top: 1px solid fade(@primary-tx-color, 10%);
+            }
+
+            .tarjeta-enlace {
+                display: inline-block;
+                margin-top: 1rem;
+                font-size: 0.82rem;
+                font-weight: bold;
+                color: @secondary-bg-color;
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: darken(@secondary-bg-color, 10%);
+                }
+            }
+        }
+
+        .sucursal-mapa-bloque {
+            display: grid;
+            grid-template-columns: 0.95fr 1.25fr;
+            gap: 2.5rem;
+            align-items: center;
+            background-color: @primary-bg-color;
+            border: 1px solid fade(@primary-tx-color, 10%);
+            padding: 2rem;
+
+            .mapa-titulo {
+                font-family: Georgia, 'Times New Roman', serif;
+                font-size: 1.75rem;
+                font-weight: normal;
+                color: @primary-tx-color;
+                margin: 0;
+            }
+
+            .mapa-descripcion {
+                font-size: 0.92rem;
+                line-height: 1.65;
+                color: fade(@primary-tx-color, 82%);
+                margin: 0 0 1.75rem 0;
+            }
+
+            .mapa-cta {
+                padding: 0.85rem 1.75rem;
+                font-size: 0.85rem;
+                border-radius: 2px;
+                transition: background-color 0.2s ease, border-color 0.2s ease;
+
+                &:hover {
+                    background-color: darken(@secondary-bg-color, 7%);
+                    border-color: darken(@secondary-bg-color, 7%);
+                }
+            }
+
+            .mapa-marco {
+                background-color: @secondary-tx-color;
+                padding: 0.5rem;
+                border: 1px solid fade(@primary-tx-color, 10%);
+
+                iframe {
+                    width: 100%;
+                    height: 300px;
+                    border: 0;
+                    display: block;
+                }
+            }
+        }
+    }
+
+    @media (max-width: @media_breakpoints[laptop]) {
+        .sucursal-info {
+            .info-tarjetas-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sucursal-mapa-bloque {
+                grid-template-columns: 1fr;
+                gap: 1.75rem;
+            }
+        }
+    }
+
+    @media (max-width: @media_breakpoints[tablet]) {
+        .sucursal-info {
+            padding: 3rem 0;
+
+            .sucursal-mapa-bloque {
+                padding: 1.4rem;
+
+                .mapa-cta {
+                    width: 100%;
+                }
+
+                .mapa-marco iframe {
+                    height: 250px;
+                }
+            }
+        }
+    }
+}
