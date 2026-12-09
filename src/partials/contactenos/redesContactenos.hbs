@@ -1,0 +1,22 @@
+<section class="contactenos-redes">
+    <div class="container">
+        <div class="seccion-encabezado">
+            <span class="contactenos-antetitulo">{{contactenos.redes.etiqueta}}</span>
+            <h2 class="seccion-titulo">{{contactenos.redes.titulo}}</h2>
+            <p class="seccion-descripcion">{{contactenos.redes.descripcion}}</p>
+        </div>
+
+        <div class="redes-grid">
+            {{#each contactenos.redes.lista}}
+            <article class="red-card">
+                <span class="red-usuario">{{this.usuario}}</span>
+                <h3 class="red-nombre">{{this.nombre}}</h3>
+                <p class="red-descripcion">{{this.descripcion}}</p>
+                <a href="{{this.url}}" target="_blank" rel="noopener" class="red-enlace">
+                    {{this.enlaceTexto}} &rarr;
+                </a>
+            </article>
+            {{/each}}
+        </div>
+    </div>
+</section>
