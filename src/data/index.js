@@ -1,4 +1,5 @@
 import indexPageData from './pages/indexPages.js';
+import comoComprarPageData from './pages/comoComprarPage.js';
 
 function getAllPageContext() {
     return {
@@ -21,6 +22,7 @@ function getAllPageContext() {
 export default function getPageContext() {
     return {
         ...getAllPageContext(),
-        ...indexPageData
+        ...indexPageData,
+        ...comoComprarPageData
     };
 }
