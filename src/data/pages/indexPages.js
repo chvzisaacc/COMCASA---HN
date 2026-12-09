@@ -137,11 +137,11 @@ const indexPageData = {
         antetitulo: "LO QUE NOS MUEVE",
         mision: {
             titulo: "Nuestra misión",
-            descripcion: "Transformar y acercar la autenticidad de la piedra natural a cada proyecto en Honduras, mediante cortes precisos a la medida, selección rigurosa y asesoría directa."
+            descripcion: "Transformamos la piedra natural mediante procesos artesanales y tecnología de vanguardia,creando piezas únicas con cortes precisos para pisos, paredes y bloques estructurales.Nos comprometemos a ofrecer calidad, resistencia y belleza en cada producto, brindando soluciones duraderas para la construcción y el diseño arquitectónico."
         },
         vision: {
             titulo: "Nuestra visión",
-            descripcion: "Consolidarnos como el referente nacional en piedra natural y acabados arquitectónicos, siendo el aliado confiable de particulares, arquitectos y constructoras que buscan durabilidad y plusvalía."
+            descripcion: "Ser la empresa líder en la transformación artesanal de piedra natural en Honduras, reconocida por nuestra excelencia, innovación y compromiso con la preservación del entorno. Aspiramos a embellecer espacios con piezas únicas, promoviendo el uso sostenible de materiales naturales y fortaleciendo la construcción con acabados distintivos y de alta calidad."
         }
     },
 
@@ -169,7 +169,7 @@ const indexPageData = {
 
     equipoProcesos: {
         tituloEquipo: "Acabados que hablan por sí solos.",
-        imagenEquipo: "/images/Producto.jpeg", 
+        imagenEquipo: "/images/Producto.jpeg",
         imagenEquipoAlt: "Muestra de nuestro trabajo",
         areas: [
             {
