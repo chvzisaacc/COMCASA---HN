@@ -121,13 +121,6 @@
                 }
             }
 
-            .mapa-acciones {
-                display: flex;
-                flex-wrap: wrap;
-                align-items: center;
-                gap: 1rem 1.25rem;
-            }
-
             .mapa-cta {
                 padding: 0.85rem 1.75rem;
                 font-size: 0.85rem;
@@ -140,28 +133,45 @@
                 }
             }
 
-            .mapa-enlace-secundario {
-                font-size: 0.82rem;
-                font-weight: bold;
-                color: @secondary-bg-color;
-                text-decoration: none;
-                transition: color 0.2s ease;
-
-                &:hover {
-                    color: darken(@secondary-bg-color, 10%);
-                }
-            }
-
             .mapa-marco {
                 background-color: @secondary-tx-color;
                 padding: 0.5rem;
                 border: 1px solid fade(@primary-tx-color, 10%);
                 box-shadow: 0 10px 26px fade(@alternate-bg-color, 8%);
+                overflow: hidden;
+
+                .mapa-link {
+                    display: block;
+                    text-decoration: none;
+                    overflow: hidden;
+                }
 
                 img {
                     width: 100%;
                     height: auto;
                     display: block;
+                    transition: transform 0.3s ease;
+                }
+
+                .mapa-leyenda {
+                    display: block;
+                    padding: 0.65rem 0.5rem 0.25rem;
+                    font-size: 0.76rem;
+                    font-weight: bold;
+                    letter-spacing: 0.5px;
+                    color: @alternate-bg-color;
+                    text-align: center;
+                    transition: color 0.2s ease;
+                }
+
+                &:hover {
+                    img {
+                        transform: scale(1.02);
+                    }
+
+                    .mapa-leyenda {
+                        color: @secondary-bg-color;
+                    }
                 }
             }
         }

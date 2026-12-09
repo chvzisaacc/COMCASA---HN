@@ -36,10 +36,13 @@
                 </a>
             </div>
             <div class="mapa-marco">
-                <img
-                    src="{{sucursal.informacion.mapa.imagen}}"
-                    alt="{{sucursal.informacion.mapa.imagenAlt}}"
-                    loading="lazy" />
+                <a href="{{sucursal.informacion.mapa.botonUrl}}" target="_blank" rel="noopener" class="mapa-link" aria-label="Ver ubicación de COMCASA HN en Google Maps">
+                    <img
+                        src="{{sucursal.informacion.mapa.imagen}}"
+                        alt="{{sucursal.informacion.mapa.imagenAlt}}"
+                        loading="lazy" />
+                    <span class="mapa-leyenda">Clic para abrir ubicación en Google Maps &rarr;</span>
+                </a>
             </div>
         </div>
     </div>
