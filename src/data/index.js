@@ -1,4 +1,6 @@
 import indexPageData from './pages/indexPages.js';
+import blogData from './pages/blog.js';
+import preguntasData from './pages/preguntas.js';
 
 function getAllPageContext() {
     return {
@@ -20,6 +22,8 @@ function getAllPageContext() {
 export default function getPageContext() {
     return {
         ...getAllPageContext(),
-        ...indexPageData
+        ...indexPageData,
+        ...blogData,
+        ...preguntasData
     };
 }
