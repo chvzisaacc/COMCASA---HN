@@ -1,9 +1,9 @@
 const comoComprarPageData = {
     comoComprar: {
         hero: {
-            etiqueta: "CÓMO COMPRAR",
+            etiqueta: "CÓMO COMPRAR EN COMCASA",
             titulo: "De la primera idea a la última pieza.",
-            descripcion: "Un proceso claro, atención personalizada y piedra natural 100% hondureña cortada a la medida de tu proyecto.",
+            descripcion: "Piedra natural 100% hondureña, atención personalizada y cortes a medida para tus proyectos de construcción.",
             imagen: "./src/images/imagenAF.webp",
             imagenAlt: "Corte de piedra natural a medida en COMCASA"
         },
@@ -13,22 +13,22 @@ const comoComprarPageData = {
             lista: [
                 {
                     numero: "01 / Elige tu piedra",
-                    descripcion: "Explora piedra caliza y pizarra en modalidad rústica o con corte a medida para tu espacio.",
+                    descripcion: "Escoge piedra caliza o pizarra en modalidad rústica o corte a medida para paredes, pisos, muros y fachadas.",
                     esLupa: true
                 },
                 {
                     numero: "02 / Cuéntanos tu proyecto",
-                    descripcion: "Comparte el tipo de aplicación, medidas deseadas (hasta 50 cm de largo) y ubicación de entrega.",
+                    descripcion: "Indícanos el alto, ancho y largo (hasta 50 cm), el acabado rústico o pulido y el tipo de aplicación en obra.",
                     esMensaje: true
                 },
                 {
                     numero: "03 / Recibe tu cotización",
-                    descripcion: "Definimos tipo de piedra, acabado rústico o pulido, cantidades y tiempos según tu obra.",
+                    descripcion: "Definimos cantidades, tiempos de corte con discos diamantados y condiciones comerciales según tu pedido.",
                     esRegla: true
                 },
                 {
                     numero: "04 / Hagámoslo realidad",
-                    descripcion: "Confirmas tu pedido, preparamos tu lote con control de calidad y coordinamos la entrega.",
+                    descripcion: "Confirmas tu pedido, revisamos cada pieza en control de calidad contra grietas o defectos y coordinamos el envío.",
                     esCamion: true
                 }
             ]
@@ -36,19 +36,19 @@ const comoComprarPageData = {
         info: [
             {
                 titulo: "Métodos de pago",
-                descripcion: "Transferencia bancaria, facturación formal y opciones de pago según tu cotización.",
-                nota: "Confirma los datos bancarios y condiciones comerciales con tu asesor."
+                descripcion: "Contamos con transferencia bancaria y procesos de facturación formal adaptados a cada cotización.",
+                nota: "Consulta por descuentos e incentivos comerciales para clientes recurrentes o proyectos de gran volumen."
             },
             {
                 titulo: "Entrega a domicilio o a obra",
-                descripcion: "Coordinamos la logística desde Tegucigalpa según tipo de piedra, volumen y destino.",
-                nota: "Costos de transporte, cobertura y plazos por confirmar antes de tu compra."
+                descripcion: "Coordinamos la logística desde Tegucigalpa, M.D.C. según el tipo de piedra, volumen y destino.",
+                nota: "Optimizamos rutas junto a transportistas para proteger cada pieza y cumplir con los tiempos acordados."
             }
         ],
         cta: {
-            etiqueta: "TU OBRA, A OTRA ESCALA",
+            etiqueta: "CONSTRUCTORAS Y ARQUITECTOS",
             titulo: "Un suministro pensado para tu proyecto.",
-            descripcion: "Comparte planos, volúmenes estimados y etapas de obra. Con capacidad de hasta 80 m² diarios, revisamos cortes a medida, acabados y entregas programadas para definir una propuesta comercial.",
+            descripcion: "Comparte planos, volúmenes estimados y etapas de obra. Con capacidad de hasta 80 m² diarios (2,400 m² mensuales), programamos cortes a medida, acabados y entregas puntuales.",
             textoBoton: "Cotizar para mi constructora",
             enlaceBoton: "contactenos.html"
         }
