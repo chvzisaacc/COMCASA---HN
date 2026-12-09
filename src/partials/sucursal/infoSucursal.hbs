@@ -16,11 +16,6 @@
                     {{/each}}
                 </ul>
                 <p class="tarjeta-nota">{{this.nota}}</p>
-                {{#if this.enlaceUrl}}
-                <a href="{{this.enlaceUrl}}" target="_blank" rel="noopener" class="tarjeta-enlace">
-                    {{this.enlaceTexto}} &rarr;
-                </a>
-                {{/if}}
             </article>
             {{/each}}
         </div>
@@ -36,14 +31,9 @@
                     <li>{{this}}</li>
                     {{/each}}
                 </ul>
-                <div class="mapa-acciones">
-                    <a href="{{sucursal.informacion.mapa.botonUrl}}" target="_blank" rel="noopener" class="button mapa-cta">
-                        {{sucursal.informacion.mapa.botonTexto}} &rarr;
-                    </a>
-                    <a href="{{sucursal.informacion.mapa.botonSecundarioUrl}}" target="_blank" rel="noopener" class="mapa-enlace-secundario">
-                        {{sucursal.informacion.mapa.botonSecundarioTexto}} &rarr;
-                    </a>
-                </div>
+                <a href="{{sucursal.informacion.mapa.botonUrl}}" target="_blank" rel="noopener" class="button mapa-cta">
+                    {{sucursal.informacion.mapa.botonTexto}} &rarr;
+                </a>
             </div>
             <div class="mapa-marco">
                 <img
