@@ -18,13 +18,13 @@ jobs:
   build:
     environment:
       name: github-pages
-      url: ${{ steps.github-pages.output.url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Clonar el Repositorio
         uses: actions/checkout@v4
       - name: Instalar Nodejs
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v4
         with:
           node-version: '24'
       - name: Instalar Dependencias del Proyecto
@@ -38,4 +38,5 @@ jobs:
         with:
           path: './dist'
       - name: Publicar Artefactos
+        id: deployment
         uses: actions/deploy-pages@v4
