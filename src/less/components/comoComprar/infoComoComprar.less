@@ -1,0 +1,56 @@
+.info-comprar {
+    background-color: @primary-bg-color;
+    padding: 4.5rem 0;
+
+    .lista-tarjetas {
+        display: flex;
+        gap: 2rem;
+    }
+
+    .tarjeta-info {
+        flex: 1;
+        background-color: #e3e3e1;
+        padding: 2.5rem;
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            font-weight: normal;
+            color: #6b4f35;
+            margin: 0 0 1rem 0;
+        }
+
+        .descripcion {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: @primary-tx-color;
+            margin: 0 0 1.25rem 0;
+        }
+
+        .nota {
+            font-size: 0.85rem;
+            line-height: 1.4;
+            color: #7a5c3e;
+            margin: 0;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .info-comprar {
+        padding: 3rem 0;
+
+        .lista-tarjetas {
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .tarjeta-info {
+            padding: 1.75rem;
+
+            h2 {
+                font-size: 1.65rem;
+            }
+        }
+    }
+}

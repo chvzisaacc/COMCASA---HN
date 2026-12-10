@@ -1,0 +1,51 @@
+<section class="pasos-comprar">
+    <div class="container">
+        <div class="pasos-encabezado">
+            <span class="etiqueta">{{comoComprar.pasos.etiqueta}}</span>
+            <h2>{{comoComprar.pasos.titulo}}</h2>
+        </div>
+
+        <div class="lista-pasos">
+            {{#each comoComprar.pasos.lista}}
+            <div class="paso-item">
+                <div class="paso-icono">
+                    {{#if esLupa}}
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="20" y1="20" x2="16" y2="16"></line>
+                    </svg>
+                    {{/if}}
+                    {{#if esMensaje}}
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M4 5h16v11H8l-4 4V5z"></path>
+                        <line x1="8" y1="9" x2="16" y2="9"></line>
+                        <line x1="8" y1="12.5" x2="13" y2="12.5"></line>
+                    </svg>
+                    {{/if}}
+                    {{#if esRegla}}
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="3" y="8" width="18" height="8"></rect>
+                        <line x1="7" y1="8" x2="7" y2="12"></line>
+                        <line x1="11" y1="8" x2="11" y2="11"></line>
+                        <line x1="15" y1="8" x2="15" y2="12"></line>
+                        <line x1="19" y1="8" x2="19" y2="11"></line>
+                    </svg>
+                    {{/if}}
+                    {{#if esCamion}}
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="2" y="6" width="13" height="10"></rect>
+                        <path d="M15 10h4l3 3v3h-7V10z"></path>
+                        <circle cx="6.5" cy="17.5" r="2"></circle>
+                        <circle cx="18" cy="17.5" r="2"></circle>
+                    </svg>
+                    {{/if}}
+                </div>
+                <div class="paso-texto">
+                    <h3>{{numero}}</h3>
+                    <p>{{descripcion}}</p>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
