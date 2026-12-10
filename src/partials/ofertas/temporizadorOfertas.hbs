@@ -1,0 +1,13 @@
+﻿<section class="temporizador" aria-label="Tiempo restante de las ofertas">
+  <div class="contenedor">
+    <p class="etiqueta-tiempo">{{temporizador.etiqueta}}</p>
+    <div class="centro">
+      <ul>
+        {{#each temporizador.unidades}}
+        <li><span class="valor">{{valor}}</span><span class="unidad">{{unidad}}</span></li>
+        {{/each}}
+      </ul>
+      <p class="aviso">{{temporizador.aviso}}</p>
+    </div>
+  </div>
+</section>

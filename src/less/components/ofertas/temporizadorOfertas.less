@@ -1,0 +1,48 @@
+.pagina-ofertas {
+  .temporizador {
+    background: @ofe-panel;
+    padding: 1.25rem 0;
+
+    .contenedor {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .etiqueta-tiempo {
+      margin: 0;
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: @ofe-marron;
+    }
+
+    ul { display: flex; gap: 1.75rem; justify-content: center; }
+    li { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }
+
+    .valor {
+      font-family: @ofe-fuente-titulos;
+      font-weight: 500;
+      font-size: 1.9rem;
+      line-height: 1;
+      color: @ofe-marron;
+    }
+
+    .unidad { font-size: 0.55rem; letter-spacing: 0.06em; color: @ofe-suave; }
+    .aviso { margin: 0.6rem 0 0; font-size: 0.6rem; color: @ofe-suave; }
+
+    @media (min-width: @ofe-bp-md) {
+      .contenedor {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: start;
+        text-align: left;
+      }
+
+      .centro { grid-column: 2; text-align: center; }
+    }
+  }
+}

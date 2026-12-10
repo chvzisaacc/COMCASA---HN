@@ -5,14 +5,34 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ofertas | {{siteName}}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./src/less/style.less" />
     <script type="module" src="./src/js/main.js"></script>
 </head>
 
 <body>
-    {{>Navbar}}
-    {{>Ofertas}}
-    {{>Footer}}
+    {{> HeaderFooter/header}}
+
+    <main class="pagina-ofertas">
+        {{> ofertas/heroOfertas}}
+        {{> ofertas/temporizadorOfertas}}
+
+        <section class="ofertas">
+            <div class="contenedor">
+                <ul class="grid">
+                    {{#each productos}}
+                        {{> ofertas/cardOfertas}}
+                    {{/each}}
+                </ul>
+
+                <p class="nota">Precios de ejemplo para esta demostración. Condiciones y vigencia por confirmar.</p>
+            </div>
+        </section>
+    </main>
+
+    {{> HeaderFooter/footer}}
 </body>
 
 </html>

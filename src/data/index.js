@@ -1,6 +1,6 @@
 import indexPageData from './pages/indexPages.js';
-import blogData from './pages/blog.js';
-import preguntasData from './pages/preguntas.js';
+import catalogoPageData from './pages/catalogoPages.js';
+import ofertasPageData from './pages/ofertasPages.js';
 
 function getAllPageContext() {
     return {
@@ -19,11 +19,37 @@ function getAllPageContext() {
     };
 }
 
-export default function getPageContext() {
+function getSharedLayout(page) {
+    const actual = (page || "/index.html").replace("/", "");
+    return {
+        header: {
+            ...indexPageData.header,
+            navigation: indexPageData.header.navigation.map((item) => ({
+                ...item,
+                active: item.url === actual
+            }))
+        },
+        footer: indexPageData.footer
+    };
+}
+
+export default function getPageContext(page) {
+    let pageData;
+    switch (page) {
+        case "/catalogo.html":
+            pageData = catalogoPageData;
+            break;
+        case "/ofertas.html":
+            pageData = ofertasPageData;
+            break;
+        case "/index.html":
+        default:
+            pageData = indexPageData;
+            break;
+    }
     return {
         ...getAllPageContext(),
-        ...indexPageData,
-        ...blogData,
-        ...preguntasData
+        ...pageData,
+        ...getSharedLayout(page)
     };
 }

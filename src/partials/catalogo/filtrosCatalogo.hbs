@@ -1,0 +1,31 @@
+<form class="filtros" aria-label="Filtros del catálogo">
+  <div class="filtro">
+    <label for="filtro-tipo">Tipo de piedra</label>
+    <select id="filtro-tipo" name="tipo">
+      <option value="">Todos</option>
+      {{#each filtros.piedras}}
+      <option value="{{valor}}">{{texto}}</option>
+      {{/each}}
+    </select>
+  </div>
+  <div class="filtro">
+    <label for="filtro-uso">Uso</label>
+    <select id="filtro-uso" name="uso">
+      <option value="">Todos</option>
+      {{#each filtros.usos}}
+      <option value="{{valor}}">{{texto}}</option>
+      {{/each}}
+    </select>
+  </div>
+  <div class="filtro">
+    <label for="filtro-categoria">Categoría</label>
+    <select id="filtro-categoria" name="categoria">
+      <option value="">Todas</option>
+      {{#each filtros.categorias}}
+      <option value="{{valor}}">{{texto}}</option>
+      {{/each}}
+    </select>
+  </div>
+</form>
+
+<p class="resultados" aria-live="polite">{{totalResultados}} materiales disponibles</p>
