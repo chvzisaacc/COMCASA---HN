@@ -1,0 +1,38 @@
+<section class="acerca-equipo-proceso">
+  <div class="bloque-equipo">
+    <div class="container">
+      <h2 class="titulo-seccion">{{equipoProcesos.tituloEquipo}}</h2>
+
+      <div class="equipo-banner">
+        <img src="{{equipoProcesos.imagenEquipo}}" alt="{{equipoProcesos.imagenEquipoAlt}}">
+      </div>
+
+      <div class="areas-grid">
+        {{#each equipoProcesos.areas}}
+          <div class="area-item">
+            <h3 class="area-titulo">{{this.titulo}}</h3>
+            <p class="area-descripcion">{{this.descripcion}}</p>
+          </div>
+        {{/each}}
+      </div>
+
+      <p class="nota-equipo">{{equipoProcesos.notaEquipo}}</p>
+    </div>
+  </div>
+
+  <div class="bloque-proceso">
+    <div class="container">
+      <h2 class="titulo-seccion">{{equipoProcesos.tituloProceso}}</h2>
+
+      <div class="pasos-grid">
+        {{#each equipoProcesos.pasos}}
+          <div class="paso-item">
+            <span class="paso-numero">{{this.numero}}</span>
+            <h3 class="paso-titulo">{{this.titulo}}</h3>
+            <p class="paso-descripcion">{{this.descripcion}}</p>
+          </div>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</section>

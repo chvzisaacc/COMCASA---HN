@@ -1,0 +1,207 @@
+.portada-inicio {
+    position: relative;
+    width: 100%;
+    min-height: 85vh;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: @alternate-bg-color;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    .portada-capa {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg,
+                fade(@alternate-bg-color, 90%) 0%,
+                fade(@alternate-bg-color, 65%) 45%,
+                fade(@alternate-bg-color, 15%) 100%);
+        z-index: 1;
+    }
+
+    .portada-contenedor {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        padding: 4.5rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .portada-contenido {
+        max-width: 540px;
+
+        .portada-antetitulo {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: @alternate-tx-color;
+            opacity: 0.85;
+            margin-bottom: 1.25rem;
+        }
+
+        .portada-titulo {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 3.5rem;
+            font-weight: normal;
+            line-height: 1.08;
+            color: @secondary-tx-color;
+            margin: 0 0 1.5rem 0;
+        }
+
+        .portada-subtitulo {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: @alternate-tx-color;
+            margin: 0 0 2rem 0;
+        }
+
+        .portada-acciones {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            margin-bottom: 1.75rem;
+
+            .portada-boton-primario {
+                padding: 0.9rem 2rem;
+                font-size: 0.85rem;
+                color: @primary-tx-color;
+                border-radius: 2px;
+                transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+                &:hover {
+                    background-color: darken(@secondary-bg-color, 7%);
+                    border-color: darken(@secondary-bg-color, 7%);
+                    color: @secondary-tx-color;
+                }
+            }
+
+            .portada-boton-secundario {
+                background-color: fade(@alternate-bg-color, 45%);
+                border: 1px solid fade(@secondary-tx-color, 65%);
+                color: @secondary-tx-color;
+                padding: 0.9rem 2rem;
+                font-size: 0.85rem;
+                border-radius: 2px;
+                transition: background-color 0.2s ease, border-color 0.2s ease;
+
+                &:hover {
+                    background-color: fade(@secondary-tx-color, 15%);
+                    border-color: @secondary-tx-color;
+                }
+            }
+        }
+
+        .portada-nota {
+            font-size: 0.72rem;
+            color: @alternate-tx-color;
+            opacity: 0.7;
+            margin: 0;
+        }
+    }
+
+    .portada-insignia {
+        background-color: fade(@alternate-bg-color, 92%);
+        padding: 1rem 1.35rem;
+        max-width: 280px;
+        border-left: 2px solid @secondary-bg-color;
+
+        .insignia-antetitulo {
+            display: block;
+            font-size: 0.58rem;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: @alternate-tx-color;
+            margin-bottom: 0.35rem;
+            opacity: 0.75;
+        }
+
+        .insignia-texto {
+            font-size: 0.82rem;
+            line-height: 1.4;
+            color: @secondary-tx-color;
+            margin: 0;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[laptop]) {
+        min-height: 520px;
+
+        .portada-contenido {
+            .portada-titulo {
+                font-size: 3rem;
+            }
+        }
+    }
+
+    @media(max-width: @media_breakpoints[tablet]) {
+        min-height: auto;
+        background-position: center center;
+
+        .portada-capa {
+            background: linear-gradient(180deg,
+                    fade(@alternate-bg-color, 88%) 0%,
+                    fade(@alternate-bg-color, 78%) 100%);
+        }
+
+        .portada-contenedor {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2.5rem;
+            padding-top: 3.5rem;
+            padding-bottom: 3.5rem;
+        }
+
+        .portada-contenido {
+            max-width: 100%;
+
+            .portada-titulo {
+                font-size: 2.5rem;
+            }
+        }
+
+        .portada-insignia {
+            max-width: 100%;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: @media_breakpoints[movil]) {
+        .portada-contenedor {
+            padding-top: 2.75rem;
+            padding-bottom: 2.75rem;
+        }
+
+        .portada-contenido {
+            .portada-antetitulo {
+                font-size: 0.62rem;
+                letter-spacing: 1.5px;
+            }
+
+            .portada-titulo {
+                font-size: 2.1rem;
+            }
+
+            .portada-subtitulo {
+                font-size: 0.88rem;
+            }
+
+            .portada-acciones {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.75rem;
+
+                .portada-boton-primario,
+                .portada-boton-secundario {
+                    width: 100%;
+                    padding: 0.85rem 1.25rem;
+                }
+            }
+        }
+    }
+}

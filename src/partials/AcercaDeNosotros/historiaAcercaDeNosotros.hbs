@@ -1,0 +1,33 @@
+<section class="acerca-historia">
+  <div class="container">
+    <div class="historia-grid">
+      <div class="historia-imagen">
+        <div class="marco-imagen">
+          <img src="{{historia.imagen}}" alt="{{historia.imagenAlt}}">
+        </div>
+      </div>
+
+      <div class="historia-contenido">
+        <span class="antetitulo">{{historia.antetitulo}}</span>
+        <h2 class="titulo-seccion">{{historia.titulo}}</h2>
+        
+        <p class="parrafo">{{historia.parrafo1}}</p>
+        <p class="parrafo">{{historia.parrafo2}}</p>
+
+        <a href="{{historia.enlaceCatalogo.url}}" class="enlace-flecha">
+          {{historia.enlaceCatalogo.etiqueta}} &rarr;
+        </a>
+      </div>
+    </div>
+
+    <div class="historia-hitos">
+      {{#each historia.hitos}}
+        <article class="hito-card">
+          <span class="hito-anio">{{this.anio}}</span>
+          <h3 class="hito-titulo">{{this.titulo}}</h3>
+          <p class="hito-detalle">{{this.detalle}}</p>
+        </article>
+      {{/each}}
+    </div>
+  </div>
+</section>

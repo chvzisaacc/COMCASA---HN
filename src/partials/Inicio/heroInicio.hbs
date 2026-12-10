@@ -1,0 +1,34 @@
+<section class="portada-inicio" style="background-image: url('{{heroInicio.backgroundImage}}');">
+    <div class="portada-capa"></div>
+
+    <div class="portada-contenedor">
+        <div class="portada-contenido">
+            <span class="portada-antetitulo">{{heroInicio.eyebrow}}</span>
+
+            <h1 class="portada-titulo">{{heroInicio.title}}</h1>
+
+            <p class="portada-subtitulo">
+                {{heroInicio.subtitleLine1}}<br>
+                {{heroInicio.subtitleLine2}}
+            </p>
+
+            <div class="portada-acciones">
+                <a href="{{heroInicio.primaryCta.url}}" class="button portada-boton-primario">
+                    {{heroInicio.primaryCta.label}} &rarr;
+                </a>
+                <a href="{{heroInicio.secondaryCta.url}}" class="button portada-boton-secundario">
+                    {{heroInicio.secondaryCta.label}}
+                </a>
+            </div>
+
+            <p class="portada-nota">{{heroInicio.footnote}}</p>
+        </div>
+
+        {{#if heroInicio.badge}}
+        <div class="portada-insignia">
+            <span class="insignia-antetitulo">{{heroInicio.badge.eyebrow}}</span>
+            <p class="insignia-texto">{{heroInicio.badge.text}}</p>
+        </div>
+        {{/if}}
+    </div>
+</section>

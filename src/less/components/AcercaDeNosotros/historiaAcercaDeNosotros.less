@@ -1,0 +1,162 @@
+.acerca-historia {
+  background-color: @primary-bg-color;
+  padding-top: 4.5rem;
+  padding-bottom: 5rem;
+
+  .historia-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .historia-imagen {
+    .marco-imagen {
+      padding: 0.65rem;
+      background-color: @secondary-tx-color;
+      border: 1px solid fade(@primary-tx-color, 10%);
+      box-shadow: 0 12px 30px fade(@alternate-bg-color, 8%);
+
+      img {
+        width: 100%;
+        height: 430px;
+        object-fit: cover;
+        display: block;
+      }
+    }
+  }
+
+  .historia-contenido {
+    .antetitulo {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: bold;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: @secondary-bg-color;
+      margin-bottom: 0.9rem;
+    }
+
+    .titulo-seccion {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 2.45rem;
+      font-weight: normal;
+      line-height: 1.15;
+      color: @primary-tx-color;
+      white-space: pre-line;
+      margin: 0 0 1.5rem 0;
+    }
+
+    .parrafo {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: fade(@primary-tx-color, 85%);
+      margin: 0 0 1.15rem 0;
+    }
+
+    .enlace-flecha {
+      display: inline-block;
+      margin-top: 1rem;
+      font-size: 0.82rem;
+      font-weight: bold;
+      color: @primary-tx-color;
+      text-decoration: none;
+      border-bottom: 2px solid @secondary-bg-color;
+      padding-bottom: 0.3rem;
+      transition: color 0.2s ease, padding-left 0.2s ease;
+
+      &:hover {
+        color: @secondary-bg-color;
+        padding-left: 0.25rem;
+      }
+    }
+  }
+
+  .historia-hitos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+    margin-top: 4rem;
+
+    .hito-card {
+      background-color: @secondary-tx-color;
+      border: 1px solid fade(@primary-tx-color, 10%);
+      border-top: 3px solid @secondary-bg-color;
+      padding: 1.75rem 1.5rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+      &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 24px fade(@alternate-bg-color, 7%);
+      }
+
+      .hito-anio {
+        display: inline-block;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.1rem;
+        font-weight: bold;
+        color: @secondary-bg-color;
+        margin-bottom: 0.6rem;
+      }
+
+      .hito-titulo {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.2rem;
+        font-weight: normal;
+        color: @primary-tx-color;
+        margin: 0 0 0.65rem 0;
+      }
+
+      .hito-detalle {
+        font-size: 0.8rem;
+        line-height: 1.6;
+        color: fade(@primary-tx-color, 80%);
+        margin: 0;
+      }
+    }
+  }
+
+  @media (max-width: @media_breakpoints[laptop]) {
+    .historia-grid {
+      gap: 2.5rem;
+    }
+
+    .historia-contenido .titulo-seccion {
+      font-size: 2.15rem;
+    }
+  }
+
+  @media (max-width: @media_breakpoints[tablet]) {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+
+    .historia-grid {
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+    }
+
+    .historia-imagen {
+      order: 2;
+
+      .marco-imagen img {
+        height: 320px;
+      }
+    }
+
+    .historia-contenido {
+      order: 1;
+    }
+
+    .historia-hitos {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-top: 3rem;
+    }
+  }
+
+  @media (max-width: @media_breakpoints[movil]) {
+    .historia-contenido .titulo-seccion {
+      font-size: 1.85rem;
+    }
+  }
+}
