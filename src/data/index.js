@@ -1,8 +1,9 @@
 import indexPageData from './pages/indexPages.js';
+import blogData from './pages/blog.js';
+import preguntasData from './pages/preguntas.js';
 
 function getAllPageContext() {
     return {
-        siteName: "COMCASA HN",
         navLinks: [
             { href: "index.html", label: "Inicio" },
             { href: "acerca-de-nosotros.html", label: "Acerca de nosotros" },
@@ -21,6 +22,8 @@ function getAllPageContext() {
 export default function getPageContext() {
     return {
         ...getAllPageContext(),
-        ...indexPageData
+        ...indexPageData,
+        ...blogData,
+        ...preguntasData
     };
 }
