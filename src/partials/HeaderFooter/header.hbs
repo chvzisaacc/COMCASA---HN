@@ -9,11 +9,17 @@
                 </div>
             </a>
 
+            <button class="menu-hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion-principal">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
             <a href="{{header.cta.url}}" class="button encabezado-boton">{{header.cta.label}}</a>
         </div>
     </div>
 
-    <nav class="navegacion-principal">
+    <nav class="navegacion-principal" id="navegacion-principal">
         <div class="navegacion-contenedor">
             <ul class="navegacion-lista">
                 {{#each header.navigation}}

@@ -1,6 +1,27 @@
 import "./contactenos.js";
 
 console.log("COMCASA HN cargado");
+
+const botonMenu = document.querySelector(".menu-hamburguesa");
+const navegacion = document.querySelector(".navegacion-principal");
+
+if (botonMenu && navegacion) {
+    botonMenu.addEventListener("click", () => {
+        const abierto = navegacion.classList.toggle("abierto");
+        botonMenu.classList.toggle("abierto", abierto);
+        botonMenu.setAttribute("aria-expanded", abierto ? "true" : "false");
+        botonMenu.setAttribute("aria-label", abierto ? "Cerrar menú" : "Abrir menú");
+    });
+
+    navegacion.querySelectorAll("a").forEach((enlace) => {
+        enlace.addEventListener("click", () => {
+            navegacion.classList.remove("abierto");
+            botonMenu.classList.remove("abierto");
+            botonMenu.setAttribute("aria-expanded", "false");
+            botonMenu.setAttribute("aria-label", "Abrir menú");
+        });
+    });
+}
 import './galeria.js';
 import './catalogo.js';
 

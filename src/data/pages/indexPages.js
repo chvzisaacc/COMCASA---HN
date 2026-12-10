@@ -35,18 +35,18 @@ const indexPageData = {
         explore: {
             heading: "EXPLORA",
             col1: [
-                { label: "Inicio", url: "/" },
-                { label: "Acerca de nosotros", url: "/acerca-de-nosotros" },
-                { label: "Catálogo", url: "/catalogo" },
-                { label: "Ofertas", url: "/ofertas" },
-                { label: "Cómo comprar", url: "/como-comprar" }
+                { label: "Inicio", url: "index.html" },
+                { label: "Acerca de nosotros", url: "acerca-de-nosotros.html" },
+                { label: "Catálogo", url: "catalogo.html" },
+                { label: "Ofertas", url: "ofertas.html" },
+                { label: "Cómo comprar", url: "como-comprar.html" }
             ],
             col2: [
-                { label: "Galería de imágenes", url: "/galeria" },
-                { label: "Blog", url: "/blog" },
-                { label: "Preguntas frecuentes", url: "/faq" },
-                { label: "Sucursal", url: "/sucursal" },
-                { label: "Contáctenos", url: "/contacto" }
+                { label: "Galería de imágenes", url: "galeria.html" },
+                { label: "Blog", url: "blog.html" },
+                { label: "Preguntas frecuentes", url: "preguntas.html" },
+                { label: "Sucursal", url: "sucursal.html" },
+                { label: "Contáctenos", url: "contactenos.html" }
             ]
         },
         contact: {
@@ -82,11 +82,11 @@ const indexPageData = {
         subtitleLine2: "Transformamos la piedra en espacios que perduran.",
         primaryCta: {
             label: "Ver catálogo",
-            url: "/catalogo"
+            url: "catalogo.html"
         },
         secondaryCta: {
             label: "Cotizar mi proyecto",
-            url: "/cotizacion"
+            url: "contactenos.html"
         },
         footnote: "Para tu hogar. Para grandes obras.",
         badge: {
@@ -128,7 +128,7 @@ const indexPageData = {
         ],
         enlaceCatalogo: {
             etiqueta: "Explora nuestro catálogo",
-            url: "/catalogo"
+            url: "catalogo.html"
         }
     },
 
