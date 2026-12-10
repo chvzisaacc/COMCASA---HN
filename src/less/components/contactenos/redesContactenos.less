@@ -1,0 +1,81 @@
+.page-contactenos {
+    .contactenos-redes {
+        background-color: @primary-bg-color;
+        padding: 4.5rem 0;
+
+        .seccion-encabezado {
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+        }
+
+        .redes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+        }
+
+        .red-card {
+            background-color: @secondary-tx-color;
+            border: 1px solid fade(@primary-tx-color, 10%);
+            border-top: 3px solid @alternate-bg-color;
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-top-color 0.2s ease;
+
+            &:hover {
+                transform: translateY(-3px);
+                border-top-color: @secondary-bg-color;
+                box-shadow: 0 12px 26px fade(@alternate-bg-color, 8%);
+            }
+
+            .red-usuario {
+                font-size: 0.72rem;
+                font-weight: bold;
+                letter-spacing: 1.5px;
+                text-transform: uppercase;
+                color: @secondary-bg-color;
+                margin-bottom: 0.5rem;
+            }
+
+            .red-nombre {
+                font-family: Georgia, 'Times New Roman', serif;
+                font-size: 1.4rem;
+                font-weight: normal;
+                color: @primary-tx-color;
+                margin: 0 0 0.75rem 0;
+            }
+
+            .red-descripcion {
+                font-size: 0.88rem;
+                line-height: 1.6;
+                color: fade(@primary-tx-color, 78%);
+                margin: 0 0 1.4rem 0;
+            }
+
+            .red-enlace {
+                margin-top: auto;
+                font-size: 0.82rem;
+                font-weight: bold;
+                color: @alternate-bg-color;
+                text-decoration: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: @secondary-bg-color;
+                }
+            }
+        }
+    }
+
+    @media (max-width: @media_breakpoints[tablet]) {
+        .contactenos-redes {
+            padding: 3rem 0;
+
+            .redes-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+        }
+    }
+}

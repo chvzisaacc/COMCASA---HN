@@ -5,6 +5,8 @@ import comoComprarPageData from './pages/comoComprarPage.js';
 import blogData from './pages/blog.js';
 import preguntasData from './pages/preguntas.js';
 import galeriaPageData from './pages/galeriaPages.js';
+import sucursalPageData from './pages/sucursalPage.js';
+import contactenosPageData from './pages/contactenosPage.js';
 
 function getAllPageContext() {
     return {
@@ -57,6 +59,12 @@ export default function getPageContext(page) {
             break;
         case "/galeria.html":
             pageData = galeriaPageData;
+            break;
+        case "/sucursal.html":
+            pageData = sucursalPageData;
+            break;
+        case "/contactenos.html":
+            pageData = contactenosPageData;
             break;
         case "/index.html":
         default:
