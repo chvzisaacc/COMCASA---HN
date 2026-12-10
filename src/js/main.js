@@ -2,6 +2,7 @@ import "./contactenos.js";
 
 console.log("COMCASA HN cargado");
 import './galeria.js';
+import './catalogo.js';
 
 const cards = document.querySelectorAll(".page-blog .card");
 
