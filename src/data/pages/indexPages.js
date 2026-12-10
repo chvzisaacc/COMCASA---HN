@@ -57,7 +57,6 @@ const indexPageData = {
             address: "Anillo Periférico Sur, 600 mts adelante del nuevo local de Larach & Cia, adelante de Yonker Gutiérrez.",
             hoursWeek: "Lun–Vie 9:00–18:00",
             hoursSat: "Sáb 9:00–14:00",
-            hoursNote: "Horarios por confirmar"
         },
         socialSection: {
             heading: "SIGAMOS EN CONTACTO",
