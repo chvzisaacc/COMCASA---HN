@@ -1,0 +1,38 @@
+// Mismo método que grid.less del ejemplo: genera .col-1 ... .col-12
+.generarColsGaleria(@prefijo, @columnas, @iteracion: 1)
+    when (@iteracion =< @columnas)
+{
+    @selector: ~'.col-@{prefijo}@{iteracion}';
+    @ancho: (100% / @columnas * @iteracion);
+
+    @{selector} {
+        flex-basis: @ancho;
+    }
+
+    .generarColsGaleria(@prefijo, @columnas, (@iteracion + 1));
+}
+
+.page-galeria {
+    .grid {
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            // Si una foto queda sola en la última fila (tablet), va centrada
+            justify-content: center;
+            // Compensa el padding de las columnas para alinear las fotos con el título
+            margin: @galeria_units[0] (@galeria_units[2] * -1);
+            [class*="col-"] {
+                flex: 0 0;
+                display: flex;
+                padding: @galeria_units[2];
+            }
+            .generarColsGaleria('', 12);
+            @media (min-width: @galeria_breakpoints[tablet]) {
+                .generarColsGaleria('m-', 12);
+            }
+            @media (min-width: @galeria_breakpoints[desktop]) {
+                .generarColsGaleria('l-', 12);
+            }
+        }
+    }
+}

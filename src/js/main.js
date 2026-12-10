@@ -1,4 +1,5 @@
 console.log("COMCASA HN cargado");
+import './galeria.js';
 
 const cards = document.querySelectorAll(".page-blog .card");
 

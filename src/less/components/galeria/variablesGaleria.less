@@ -1,0 +1,33 @@
+// Medidas de la galería (los colores salen de variables.less de main)
+@galeria_breakpoints: {
+    tablet: 720px;
+    desktop: 1025px;
+}
+
+@galeria_alturas: {
+    normal: 260px;
+    grande-tablet: 320px;
+    grande: 440px;
+    carrusel-foto-movil: 240px;
+    carrusel-movil: 430px;
+    carrusel: 400px;
+}
+
+@galeria-base-unit: 0.25rem;
+
+@galeria_units: {
+    0: 0rem;
+    1: @galeria-base-unit*1;
+    2: @galeria-base-unit*2;
+    3: @galeria-base-unit*3;
+    4: @galeria-base-unit*4;
+    6: @galeria-base-unit*6;
+    8: @galeria-base-unit*8;
+}
+
+.galeria-sombra-sm {
+    box-shadow: 2px 2px 3px darken(@primary-bg-color, 30%);
+}
+.galeria-sombra-md {
+    box-shadow: 5px 5px 10px darken(@primary-bg-color, 40%);
+}
