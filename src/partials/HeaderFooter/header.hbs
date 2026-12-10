@@ -1,0 +1,27 @@
+<header class="site-header">
+    <div class="main-header">
+        <div class="main-header-content">
+            <a href="{{header.brand.url}}" class="brand-logo">
+                <img src="{{header.brand.logo}}" alt="{{header.brand.title}}" class="brand-logo-img" />
+                <div class="brand-text">
+                    <span class="brand-title">{{header.brand.title}}</span>
+                    <span class="brand-subtitle">{{header.brand.subtitle}}</span>
+                </div>
+            </a>
+
+            <a href="{{header.cta.url}}" class="button header-cta">{{header.cta.label}}</a>
+        </div>
+    </div>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul class="nav-list">
+                {{#each header.navigation}}
+                <li class="nav-item {{#if this.active}}active{{/if}}">
+                    <a href="{{this.url}}">{{this.label}}</a>
+                </li>
+                {{/each}}
+            </ul>
+        </div>
+    </nav>
+</header>
