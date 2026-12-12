@@ -1,4 +1,3 @@
-// Carrusel de la galería: flechas, puntos y cambio automático
 const carrusel = document.querySelector('[data-role="galeria-carrusel"]');
 
 if (carrusel) {
