@@ -6,27 +6,19 @@
             <span>{{sucursal.hero.breadcrumbActual}}</span>
         </nav>
 
-        <div class="sucursal-hero-grid">
-            <div class="sucursal-hero-texto">
-                <span class="sucursal-antetitulo">{{sucursal.hero.etiqueta}}</span>
-                <h1 class="sucursal-titulo">{{sucursal.hero.titulo}}</h1>
-                <div class="sucursal-acento-linea"></div>
-                <p class="sucursal-descripcion">{{sucursal.hero.descripcion}}</p>
+        <div class="sucursal-hero-contenido">
+            <span class="sucursal-antetitulo">{{sucursal.hero.etiqueta}}</span>
+            <h1 class="sucursal-titulo">{{sucursal.hero.titulo}}</h1>
+            <div class="sucursal-acento-linea"></div>
+            <p class="sucursal-descripcion">{{sucursal.hero.descripcion}}</p>
 
-                <div class="sucursal-destacados">
-                    {{#each sucursal.hero.destacados}}
-                    <div class="destacado-item">
-                        <span class="destacado-valor">{{this.valor}}</span>
-                        <span class="destacado-etiqueta">{{this.etiqueta}}</span>
-                    </div>
-                    {{/each}}
+            <div class="sucursal-destacados">
+                {{#each sucursal.hero.destacados}}
+                <div class="destacado-item">
+                    <span class="destacado-valor">{{this.valor}}</span>
+                    <span class="destacado-etiqueta">{{this.etiqueta}}</span>
                 </div>
-            </div>
-
-            <div class="sucursal-hero-imagen">
-                <div class="marco-imagen">
-                    <img src="{{sucursal.hero.imagen}}" alt="{{sucursal.hero.imagenAlt}}" />
-                </div>
+                {{/each}}
             </div>
         </div>
     </div>

@@ -39,7 +39,7 @@
 
     .sucursal-hero {
         background-color: @primary-bg-color;
-        padding: 2rem 0 4.5rem 0;
+        padding: 2rem 0 4rem 0;
         border-bottom: 1px solid fade(@primary-tx-color, 10%);
 
         .sucursal-ruta {
@@ -61,14 +61,9 @@
             }
         }
 
-        .sucursal-hero-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.15fr;
-            gap: 3.25rem;
-            align-items: center;
-        }
+        .sucursal-hero-contenido {
+            max-width: 720px;
 
-        .sucursal-hero-texto {
             .sucursal-titulo {
                 font-family: Georgia, 'Times New Roman', serif;
                 font-size: 2.9rem;
@@ -79,17 +74,17 @@
             }
 
             .sucursal-descripcion {
-                font-size: 0.95rem;
+                font-size: 0.96rem;
                 line-height: 1.65;
                 color: fade(@primary-tx-color, 82%);
-                max-width: 440px;
+                max-width: 620px;
                 margin: 0 0 2rem 0;
             }
 
             .sucursal-destacados {
                 display: grid;
                 grid-template-columns: repeat(3, 1fr);
-                gap: 1.25rem;
+                gap: 1.5rem;
                 padding-top: 1.5rem;
                 border-top: 1px solid fade(@primary-tx-color, 12%);
 
@@ -113,33 +108,11 @@
                 }
             }
         }
-
-        .sucursal-hero-imagen {
-            .marco-imagen {
-                padding: 0.65rem;
-                background-color: @secondary-tx-color;
-                border: 1px solid fade(@primary-tx-color, 10%);
-                box-shadow: 0 12px 30px fade(@alternate-bg-color, 8%);
-
-                img {
-                    width: 100%;
-                    height: 360px;
-                    object-fit: cover;
-                    display: block;
-                }
-            }
-        }
     }
 
     @media (max-width: @media_breakpoints[laptop]) {
-        .sucursal-hero {
-            .sucursal-hero-grid {
-                gap: 2.25rem;
-            }
-
-            .sucursal-hero-texto .sucursal-titulo {
-                font-size: 2.4rem;
-            }
+        .sucursal-hero .sucursal-hero-contenido .sucursal-titulo {
+            font-size: 2.4rem;
         }
     }
 
@@ -151,40 +124,21 @@
         .sucursal-hero {
             padding: 1.5rem 0 3rem 0;
 
-            .sucursal-hero-grid {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .sucursal-hero-texto .sucursal-descripcion {
-                max-width: 100%;
-            }
-
-            .sucursal-hero-imagen .marco-imagen img {
-                height: 290px;
+            .sucursal-ruta {
+                margin-bottom: 1.5rem;
             }
         }
     }
 
     @media (max-width: @media_breakpoints[movil]) {
-        .sucursal-hero {
-            .sucursal-hero-texto {
-                .sucursal-titulo {
-                    font-size: 2rem;
-                }
-
-                .sucursal-destacados {
-                    grid-template-columns: 1fr;
-                    gap: 1rem;
-                }
+        .sucursal-hero .sucursal-hero-contenido {
+            .sucursal-titulo {
+                font-size: 2rem;
             }
 
-            .sucursal-hero-imagen .marco-imagen {
-                padding: 0.4rem;
-
-                img {
-                    height: 230px;
-                }
+            .sucursal-destacados {
+                grid-template-columns: 1fr;
+                gap: 1rem;
             }
         }
     }
