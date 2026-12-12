@@ -1,0 +1,31 @@
+INTEGRANTES DEL EQUIPO
+
+Nombre: Angel David Ferrufino Banegas 
+Cuenta: 0801200614092
+Usuario en Github: mykeefr09
+Rama trabajada: branch/AF
+
+Nombre: Jorge José Rodríguez Martínez
+Cuenta: 0801200602427
+Usuario en Github: exobonnie
+Rama trabajada: branch/JR
+
+Nombre: Josué Javier Mendoza Laínez
+Cuenta: 0801200613354
+Usuario en Github: JosueMendoza375
+Rama trabajada: branch/JM
+
+Nombre: Carlos Osmany Sanchez Valle
+Cuenta: 0806200200584
+Usuario en Github: sanchezcarlosvalle-arch
+Rama trabajada: branch/OS
+
+Nombre: Diego Joel Romero Moncada 
+Cuenta: 0801200617436
+Usuario en Github: diejromerom44-cmd
+Rama trabajada: branch/DR
+
+Nombre: Isaac Emanuel Chávez Cruz
+Cuenta: 0801200509509
+Usuario en Github: chvzisaacc
+Rama trabajada: branch/IC
